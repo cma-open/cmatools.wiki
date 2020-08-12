@@ -64,7 +64,7 @@ The repo is now available for use and development
 - If conda has already been installed you will see notices, if so move on to the next step
 - Close and reopen terminal
 
-# #To test your installation:
+## To test your installation:
 
 - In your terminal window, run the command:
 
