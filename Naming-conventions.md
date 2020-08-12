@@ -16,7 +16,7 @@
 ## Global variables names
 - for use within one module
 - prefix with an underscore to indicate these are module non-public, or follow convention for functions 
-- e.g. variable_name
+- e.g. global_variable_name
 
 ## Class variable names
 - lowercase, with words separated by underscores as necessary to improve readability.
@@ -38,7 +38,7 @@
 - lowercase with words separated by underscores as necessary to improve readability.
 - e.g. instance_variable_name
 
-# Constants (module constants or class constants) 
+## Constants (module constants or class constants) 
 - usually defined on a module level and written in all capital letters with underscores separating words. 
 - e.g.MAX_OVERFLOW and TOTAL.
 
