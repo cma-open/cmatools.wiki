@@ -12,13 +12,15 @@
 
  [Assumptions and context](Assumptions-and-context)
 
-[Development environment](Development-environment)
+ [Development environment](Development-environment)
 
  [Layout and structure](Layout-and-structure)
 
  [Naming conventions](Naming-conventions)
 
- [Testing](Testing)	
+ [Testing](Testing)
+	
+ [Running an application](Running-an-application)
 
 # Appendix
 
