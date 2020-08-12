@@ -5,14 +5,19 @@ This python project is structured as follows
   .github
   bin
   cmatools
-    _init__.py
-    subpackage
-      __init.py__
+    __init__.py
+    subpackage-a
+      __init__.py_
       module.py
+    subpackage-b
+      __init.__py
+      anothermodule.py
   data
   docs
   tests
-    unit-tests.py
+    unit-tests
+      subpackage-a
+      subpackage-b
     integration-tests.py
     end-to-end-tests.py
   .gitignore
