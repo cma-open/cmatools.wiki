@@ -37,7 +37,7 @@ Ensure git has been set up and configured on the development machine (use git co
 
 - Move into the directory
 
-`` .. code-block:: bash
+``` code-block:: bash
 
  cd cmatools
 ```
@@ -53,7 +53,7 @@ The repo is now available for use and development
 - This step only needs to be done once per system / machine 
 - Change directory into the project bin directory
 
-``` .. code-block:: bash
+``` code-block:: bash
 
   cd bin
   chmod +x install-miniconda.sh
@@ -68,15 +68,14 @@ The repo is now available for use and development
 
 - In your terminal window, run the command:
 
-``` .. code-block:: bash
+``` code-block:: bash
 
   conda list
 ```
 
 - Prevent the conda base environment from being automatically activated in every terminal;
 
-```
-.. code-block:: bash
+``` code-block:: bash
 
   conda config --set auto_activate_base false
 ```
@@ -84,8 +83,7 @@ The repo is now available for use and development
 - **Close and reopen terminal**
 - Update conda to latest version
 
-```
-.. code-block:: bash
+``` code-block:: bash
 
   conda update -n base -c defaults conda
 ```
@@ -95,7 +93,7 @@ The repo is now available for use and development
 - Run this script to create a local isolated conda environment
 - From within the bin directory
 
-```.. code-block:: bash
+``` code-block:: bash
 
   chmod +x create-cmatools-conda-environment-fixed.sh
  ./create-cmatools-conda-environment-fixed.sh
