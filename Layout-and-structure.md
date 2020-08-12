@@ -14,6 +14,7 @@ This python project is structured as follows
       anothermodule.py
   data
   docs
+  resources
   tests
     unit-tests
       subpackage-a
