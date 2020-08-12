@@ -22,6 +22,8 @@
 	
  [Running an application](Running-an-application)
 
+ [Sharing a package](Sharing-a-package)
+
 # Appendix
 
  [Terminology](Terminology)
