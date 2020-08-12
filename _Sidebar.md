@@ -3,6 +3,8 @@
 
  [Assumptions and context](Assumptions-and-context)
 
+[Development environment](Development-environment)
+
  [Layout and structure](Layout-and-structure)
 
  [Naming conventions](Naming-conventions)
