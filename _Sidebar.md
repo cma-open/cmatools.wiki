@@ -22,6 +22,8 @@
 
 # Appendix
 
+ [Terminology](Terminology)
+
  [1 Layout and structure](1-Layout-and-structure)
 
  [2 Naming conventions](2-Naming-conventions)
