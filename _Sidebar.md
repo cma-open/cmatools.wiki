@@ -4,7 +4,7 @@
 
 # Developers
 
-[Setup for development](Setup for development)
+[Setup for development](Setup-for-development)
 
 [Testing](Testing)
 
