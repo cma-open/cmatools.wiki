@@ -6,6 +6,8 @@
 
 [Setup for development](Setup-for-development)
 
+[Uninstall](Uninstall)
+
 [Testing](Testing)
 
 # Python package
