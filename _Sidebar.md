@@ -1,6 +1,8 @@
 
 # Python package
 
+ [Assumptions and context](Assumptions-and-context)
+
  [Layout and structure](Layout-and-structure)
 
  [Naming conventions](Naming-conventions)
