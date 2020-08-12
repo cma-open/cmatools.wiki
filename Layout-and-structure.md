@@ -12,6 +12,9 @@ This python project is structured as follows
   data
   docs
   tests
+    unit-tests.py
+    integration-tests.py
+    end-to-end-tests.py
   .gitignore
   LICENSE
   README.md
