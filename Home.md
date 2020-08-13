@@ -8,7 +8,7 @@ This wiki serves two purposes
 This will include:
 
 - layout of the main project directories, 
-- layout and conten tof subdirectories
+- layout and content of subdirectories
 - naming of directories/packages/scripts
 - use of config files
 - test structure and subdivisions
