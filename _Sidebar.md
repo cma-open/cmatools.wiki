@@ -20,6 +20,8 @@
 
  [Naming conventions](Naming-conventions)
 
+ [Command line tools](Command-lines-tools)
+
  [Testing](Testing)
 	
  [Running an application](Running-an-application)
