@@ -16,3 +16,4 @@ Refs
 
 https://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html
 https://www.sphinx-doc.org/en/1.7/markup/inline.html#cross-referencing-arbitrary-locations
+https://www.sphinx-doc.org/en/1.7/markup/code.html#includes
