@@ -4,7 +4,7 @@
 - Underscores can be used in the module name if it improves readability. 
 - e.g. midas_reader.py
 
-## Python packages 
+## Python packages (and subpackages)
 - should have short, all-lowercase names, 
 - the use of underscores is discouraged.
 - e.g. cmatools
