@@ -12,6 +12,12 @@ Options / Notes
 - Private (non public) members are not documented by default , private-members
 - Placing a label directly before a section title, allows reference  :ref:`label-name`. 
 
+Example sites with sphinx
+- https://jupyter-notebook.readthedocs.io/en/stable/
+- https://requests.readthedocs.io/en/master/
+- https://documen.tician.de/pycuda/index.html
+
+
 Refs
 
 https://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html
