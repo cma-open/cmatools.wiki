@@ -26,6 +26,8 @@
 	
  [Running an application](Running-an-application)
 
+ [Sphinx documentation](Sphinx-documentation)
+
  [Sharing a package](Sharing-a-package)
 
 # Appendix
