@@ -25,7 +25,7 @@ Options / Notes
 
 - Members (Functions, classes etc) with no docstrings will NOT be documented unless undoc flag is used, undoc-members
 - Private (non public) members are not documented by default , private-members
-- Placing a label directly before a section title, allows reference  :ref:`label-name`. 
+- Section and pages can be referenced a directly by section title, e.g.  :ref:`section-title`. 
 
 Example sites with sphinx
 - https://jupyter-notebook.readthedocs.io/en/stable/
