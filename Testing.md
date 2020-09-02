@@ -51,32 +51,7 @@ Testing of such software occurs at different levels. The naming of each level is
 
 
 
+### Sources
 
-
-
-
-
-
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
-
-
-
-Sources
-
-https://martinfowler.com/articles/practical-test-pyramid.html
+* https://martinfowler.com/articles/practical-test-pyramid.html
+* https://realpython.com/python-testing/
