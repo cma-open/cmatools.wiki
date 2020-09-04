@@ -39,3 +39,7 @@
  [2 Naming conventions](2-Naming-conventions)
 
  [3 Testing](3-Testing)	
+
+# Learning
+
+ [Log](Log)
