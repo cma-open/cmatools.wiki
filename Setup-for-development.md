@@ -140,7 +140,7 @@ When the conda environment is activated then any installation will occur into th
 ``` .. code-block:: bash
 
   cd ..
-  python setup.py develop
+  pip install -e .
 ```
 
 ## Run all tests
@@ -155,3 +155,8 @@ After installing the code and at regular points during development full unit tes
 ``` 
 
 **TODO - update this section**
+
+note re 
+
+python setup.py test
+
