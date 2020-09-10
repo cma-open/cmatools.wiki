@@ -10,6 +10,10 @@
 
 [Testing](Testing)
 
+# Management
+
+[Software requirements](Software-requirements)
+
 # Python package
 
  [Assumptions and context](Assumptions-and-context)
