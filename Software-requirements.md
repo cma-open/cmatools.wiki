@@ -1,0 +1,27 @@
+# TODO move to science repo, when two repo contents are reorganised
+
+This page details the project software requirements
+
+These specifications are used to determine the design during the software development, and help inform its testing
+
+### Software purpose summary
+
+- To allow the analysis of .........
+
+### Software use and user inputs
+
+- Software to be run via command line calls, via linux
+- User editable config to define data sources
+
+### Outputs
+
+- Capture user set config and all analysis options to allow analysis to be re-run
+
+### Data sources and inputs
+
+- Ability to select from several data sources
+- Ability to swap and replace input data sources between analysis runs 
+
+### Analysis
+
+- Ability to set specific time periods for the analysis run
