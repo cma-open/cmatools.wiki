@@ -1,4 +1,4 @@
-# TODO move to science repo, when two repo contents are reorganised
+- TODO move to science repo, when two repo contents are reorganised
 
 This page details the project software requirements
 
