@@ -15,7 +15,7 @@ These specifications are used to determine the design during the software develo
 - Software to be run via command line calls, via linux
 - User editable config to define data sources
 
-## User level
+### User level
 
 - The system is designed for an advanced / expert level user of climate data
 - The user will be expected to be intermediate / advanced linux user
