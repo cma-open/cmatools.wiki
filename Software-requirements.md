@@ -27,3 +27,13 @@ These specifications are used to determine the design during the software develo
 ### Analysis
 
 - Ability to set specific time periods for the analysis run
+
+### Non-functional requirements
+
+- Full pipeline analysis (including input data access) <= 6 hrs
+- Main data analysis (acting on locally available, pre-formated data) <= 1 hr
+- System resource <= xxxxx
+- Network resources <= xxxx
+
+
+
