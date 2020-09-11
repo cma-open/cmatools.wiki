@@ -7,6 +7,8 @@ These specifications are used to determine the design during the software develo
 ### Software purpose summary
 
 - To allow the analysis of .........
+- The system should be fully responsive to expected future updates in input datasets
+- The system should be able to recognise when input data changes are incompatible and failover safely to use previously available, compatible data
 
 ### Software use and user inputs
 
