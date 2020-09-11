@@ -17,7 +17,7 @@ These specifications are used to determine the design during the software develo
 
 ## User level
 
-- The system is designed for an expert level user of climate data
+- The system is designed for an advanced / expert level user of climate data
 - The user will be expected to be intermediate / advanced linux user
 
 ### Outputs
