@@ -34,6 +34,8 @@
 
  [Sharing a package](Sharing-a-package)
 
+ [Linking packages](Linking-packages)
+
 # Appendix
 
  [Terminology](Terminology)
