@@ -4,9 +4,9 @@ These two packages are linked together during setup and installation with the fo
 
 THe setup.py file includes the following code
 
-'''bash
+```bash
     install_requires=[
                       "cmatools @ git+https://github.com/cma-open/cmatools",
                      # "package2 @ git+https://github.com/user2/package2@branch1",
-'''
+```
 
