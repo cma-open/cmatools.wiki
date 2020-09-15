@@ -10,3 +10,7 @@ These two packages are linked together during setup and installation with the fo
 Using this code at setup ensures the linked cmatools package is available for import and use.
 
 This uses a PEP 508 URL, see [here](https://www.python.org/dev/peps/pep-0508/)
+
+### Further work
+
+Once python support is fully added to the github package features, then this may move to use that method instead of the above use within setup.
