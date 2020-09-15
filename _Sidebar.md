@@ -14,6 +14,8 @@
 
 [Software requirements](Software-requirements)
 
+[GitHub setup and use](GitHub-setup-and-use)
+
 # Python package
 
  [Assumptions and context](Assumptions-and-context)
