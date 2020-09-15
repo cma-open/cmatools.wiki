@@ -7,4 +7,6 @@ These two packages are linked together during setup and installation with the fo
                       "cmatools @ git+https://github.com/cma-open/cmatools",
 ```
 
+Using this code at setup ensures the linked cmatools package is available for import and use.
+
 This uses a PEP 508 URL, see [here](https://www.python.org/dev/peps/pep-0508/)
