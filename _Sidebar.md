@@ -16,6 +16,8 @@
 
 [GitHub setup and use](GitHub-setup-and-use)
 
+[Code quality](Code-quality)
+
 # Python package
 
  [Assumptions and context](Assumptions-and-context)
