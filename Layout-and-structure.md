@@ -39,8 +39,12 @@ This python project is structured as follows
 - requires the __init__.py file to categorise this as a package
 
 
-- data
-- docs
+## data
+- contains
+
+## docs
+- the user documentation, e.g to be build via sphinx
+- repo holds the source files, when built locally then will also contain the build files
 - resources
 
 ## tests
@@ -49,11 +53,14 @@ This python project is structured as follows
 - there are conflicting opinions about including the test directory within or outside the python package
 - TODO, clarify advantages here 
 
-- .gitignore
-- LICENSE
-- README.md
-- environment.yml
-- setup.py
+## .gitignore
+- used to set any files to be ignored by the github repo, so e.g. locally built documentatino files, or test outputs, logs etc are not added back to the repo 
+## LICENSE
+## README.md
+## environment.yml
+- any general project config should be at root level
+## setup.py
+- the setup file, at root, for installing the package
 
 
 
