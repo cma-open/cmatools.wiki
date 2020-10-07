@@ -11,12 +11,13 @@
 
 ## Class names
 - Class names should normally use the CapWords convention.
-- e.g. ObversationMetadata
+- e.g. ObservationMetadata
 
 ## Global variables names
 - for use within one module
 - prefix with an underscore to indicate these are module non-public, or follow convention for functions 
 - e.g. global_variable_name
+- e.g. _non_public_global_variable_name
 
 ## Class variable names
 - lowercase, with words separated by underscores as necessary to improve readability.
@@ -24,7 +25,7 @@
 
 ## Function names
 - lowercase, with words separated by underscores as necessary to improve readability.
-- function_name
+- e.g. function_name
 
 ## Variable names
 - lowercase, with words separated by underscores as necessary to improve readability.
@@ -40,7 +41,7 @@
 
 ## Constants (module constants or class constants) 
 - usually defined on a module level and written in all capital letters with underscores separating words. 
-- e.g.MAX_OVERFLOW and TOTAL.
+- e.g.MAX_OVERFLOW
 
 
 
