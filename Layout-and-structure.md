@@ -36,7 +36,7 @@ This python project is structured as follows
 
 ## package (e.g. cmatools)
 - the main python package code, with subpackages and modules
-- requires the __init__.py file to categoriese this as a package
+- requires the __init__.py file to categorise this as a package
 
 
 - data
@@ -44,9 +44,9 @@ This python project is structured as follows
 - resources
 
 ## tests
-- all tests, categorised into uit test, integration test, end to end tests
-- listing by test type aids with a visual assessment of test coverage
-- there are conflicting opionions about including the test directory within or outside the python package
+- all tests, categorised into unit test, integration test, end to end tests
+- listing by test type aids with a visual assessment of test coverage (by test type)
+- there are conflicting opinions about including the test directory within or outside the python package
 - TODO, clarify advantages here 
 
 - .gitignore
