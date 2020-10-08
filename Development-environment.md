@@ -5,3 +5,9 @@ Conda is used to set the development context in terms of python version and depe
 This avoids problems and issues with different python versions or dependencies being present on an end-users machine. This replaces similar functionality previously available via "virtual environments". 
 
 The setup of the development environment is described in [Setup](Setup-for-development)
+
+The main relevant files in the repo are
+
+https://github.com/cma-open/cmatools/blob/master/bin/install-miniconda.sh
+https://github.com/cma-open/cmatools/blob/master/bin/environment.yml
+https://github.com/cma-open/cmatools/blob/master/bin/create-cmatools-conda-environment.sh
