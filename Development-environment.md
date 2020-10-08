@@ -8,6 +8,6 @@ The setup of the development environment is described in [Setup](Setup-for-devel
 
 The main relevant files in the repo are
 
-https://github.com/cma-open/cmatools/blob/master/bin/install-miniconda.sh
-https://github.com/cma-open/cmatools/blob/master/bin/environment.yml
-https://github.com/cma-open/cmatools/blob/master/bin/create-cmatools-conda-environment.sh
+- https://github.com/cma-open/cmatools/blob/master/bin/install-miniconda.sh
+- https://github.com/cma-open/cmatools/blob/master/bin/environment.yml
+- https://github.com/cma-open/cmatools/blob/master/bin/create-cmatools-conda-environment.sh
