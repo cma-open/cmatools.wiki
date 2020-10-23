@@ -40,6 +40,8 @@
 
  [Linking packages](Linking-packages)
 
+ [Multi package repos](Multi-package-repos)
+
 # Appendix
 
  [Terminology](Terminology)
