@@ -10,5 +10,5 @@ python3 system.py <arguments>
 
 **Running from the command line**
 
-Whne a package is installed locally it canbbe used directly from the command line
+When a package is installed locally it can be used directly from the command line
 
