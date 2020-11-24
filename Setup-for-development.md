@@ -90,6 +90,10 @@ The repo is now available for use and development
 
 ## Setup the development environment
 
+- The name and content (packages to be installed) of the conda environment is set in the environment.yml file 
+- This is ready for use, but can be edited and commited to change the packages used
+- https://github.com/cma-open/cmatools/blob/master/bin/environment.yml
+
 - Run this script to create a local isolated conda environment
 - From within the bin directory
 
