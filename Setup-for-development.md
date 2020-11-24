@@ -33,7 +33,7 @@ Ensure git has been set up and configured on the development machine (use git co
   git clone https://github.com/cma-open/cmatools.git
 ```
 
-- Enter username and password at prompts
+- Enter username and password at prompts (not required for public repos)
 
 - Move into the directory
 
