@@ -99,8 +99,8 @@ The repo is now available for use and development
 
 ``` code-block:: bash
 
-  chmod +x create-cmatools-conda-environment-fixed.sh
- ./create-cmatools-conda-environment-fixed.sh
+  chmod +x create-cmatools-conda-environment.sh
+ ./create-cmatools-conda-environment.sh
 ```
 
 - Agree to the prompts in the terminal where required
