@@ -1,35 +1,36 @@
 In order to install the repo and system ready for development
 
+- Note the system prerequisites
+- Download the code
+- Create the development environment
+- Install the system
+- Run system tests
+
 ## Prerequisites
 
-The system is being developed on Linux with Python >=3.7
-
-Ensure git has been set up and configured on the development machine (use git config to check)
+- The system is being developed on Linux with Python >=3.7
+- Ensure git has been set up and configured on the development machine (use git config to check)
 
 
 ## Code install (linux terminal)
 
-- Change directory to where your project repo will be located locally
+- Change directory to where your project repo will be located locally, e.g.
 
 ``` code-block:: bash
-
  mkdir github-repos
  cd github-repos
 ```
 
-- Create and move into a new project directory
+- Create and move into a new project directory, e.g.
 
 ``` code-block:: bash
-
  mkdir cmatools-repo
  cd cmatools-repo
 ```
 
 - Clone the repo content from remote GitHub repo
 
-
 ``` code-block:: bash
-
   git clone https://github.com/cma-open/cmatools.git
 ```
 
@@ -38,53 +39,40 @@ Ensure git has been set up and configured on the development machine (use git co
 - Move into the directory
 
 ``` code-block:: bash
-
  cd cmatools
 ```
 
 The repo is now available for use and development
-
-(TODO add notes about multi branch dev and per branch environment config)
 
 
 ## Download and install conda
 
 - Conda is used to manage the python environment and dependencies in which the package is developed and run
 - This step only needs to be done once per system / machine 
-- Change directory into the project bin directory
+- Change directory into the project scripts directory
 
 ``` code-block:: bash
 
-  cd bin
+  cd scripts
   chmod +x install-miniconda.sh
   ./install-miniconda.sh
 ```
 
-- Follow the prompts on the installer screens.
+- This will carry out a silent install of miniconda
 - If conda has already been installed you will see notices, if so move on to the next step
-- Close and reopen terminal
 
-## To test your installation:
+
+## To test your conda installation:
 
 - In your terminal window, run the command:
 
 ``` code-block:: bash
-
   conda list
 ```
 
-- Prevent the conda base environment from being automatically activated in every terminal;
-
-``` code-block:: bash
-
-  conda config --set auto_activate_base false
-```
-
-- **Close and reopen terminal**
 - Update conda to latest version
 
 ``` code-block:: bash
-
   conda update -n base -c defaults conda
 ```
 
