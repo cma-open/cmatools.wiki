@@ -19,7 +19,16 @@
 
 [PyCharm setup](PyCharm-setup)
 
-[Testing](Testing)
+[Branch based development](Branch-based-development)
+
+[Code review and Pull requests](Code-review-and-Pull-requests)
+
+[Code quality and style](Code-quality-and-style)
+
+[Workflows (Pipelines)(Workflows-(Pipelines))
+
+[Creating a release](Creating a release)
+
 
 # Template use
 
