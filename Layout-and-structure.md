@@ -15,6 +15,7 @@ This python project is structured as follows
   data
   docs
   resources
+  scripts
   tests
     unit-tests
       subpackage-a
@@ -31,13 +32,9 @@ This python project is structured as follows
 ## .github
 - files used within github workflow actions to generate the automated pipelines (e.g. to run automated tests, trigger documentation pages) 
 
-## bin
-- execuatable scripts / shell scripts
-
 ## package (e.g. cmatools)
 - the main python package code, with subpackages and modules
 - requires the __init__.py file to categorise this as a package
-
 
 ## data
 - contains
@@ -46,6 +43,27 @@ This python project is structured as follows
 - the user documentation, e.g to be build via sphinx
 - repo holds the source files, when built locally then will also contain the build files
 - resources
+
+## scripts
+- execuatable scripts / shell scripts
+
+- _template
+  - A generic shell script template with an outline structure and prompts for script descrition, comments and examples of naming conventions
+
+- codestyle
+  - Script to reformat code style
+
+- conda
+  - Several scripts relating to the creation or remvoal of the conda development environment
+
+- docs
+  - Sphinx pages creation scripts
+
+- tests
+  - helper scripts to call all tests or seperately by test category
+
+- uninstall
+  - Uninstallation script
 
 ## tests
 - all tests, categorised into unit test, integration test, end to end tests
