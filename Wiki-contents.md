@@ -17,6 +17,7 @@ This section contains pages targeted at developers working on the project or pot
 
 - Setup for development
   - Full, repeatable instructions for setting up the system ready for development or testing
+  - This should include any specific settings or configurations for developer or tester tools
 
 - Uninstall / re-install
   - Notes on the process and helper scripts used to uninstal and re-install the system for testing
@@ -37,6 +38,10 @@ This section contains pages targeted at developers working on the project or pot
 - Code review and Pull requests
   - Steps that are followed for code review, when a modular piece of work in ready to be merged to main / master
 
+- Code quality and style
+  - Targets for developing high quality code
+  - Record of code style format
+
 - Workflows (pipelines)
   - Details of the GitHub workflow actions that are used to automate:
     - Project documentation
@@ -46,6 +51,19 @@ This section contains pages targeted at developers working on the project or pot
 - Creating a release
   - Process for manual or automated code release
 
+## Project management
+
+Notes relating to general project management, rather than code development
+
+- Software requirements
+  - Example categories used to detail the software requirements to which the development team are working 
+
+- GitHub setup and use
+  - A record of how GitHub tools are used for general project management accross Agile "Sprints"
+
+## Python package development
+
+Notes relating to the generic development of Python packages
 
  
 
