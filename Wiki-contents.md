@@ -19,6 +19,9 @@ This section contains pages targeted at developers working on the project or pot
   - Full, repeatable instructions for setting up the system ready for development or testing
   - This should include any specific settings or configurations for developer or tester tools
 
+- System tests
+  - How to run and re-un the system tests post installation and during development
+
 - Uninstall / re-install
   - Notes on the process and helper scripts used to uninstal and re-install the system for testing
 
@@ -63,8 +66,71 @@ Notes relating to general project management, rather than code development
 
 ## Python package development
 
-Notes relating to the generic development of Python packages
+Notes relating to the generic development of Python packages. These pages also give specific examples for the current repo.
 
+- Assumptions and context
+  - The context and any assumptions being made about the software system being created
+
+- Development and run environment
+  - The environment in which the system will be developed, tested and run. This includes any considerations about system dependencies, development replicability and system versioning.   
+
+- Package directory structure
+  - Listing of the key directories within the template python package and notes on content, format and options
  
+## Naming conventions
+
+- Description and examples of python naming conventions, e.g for functions, classses, variables
+
+## Command line tools
+
+- A description of options for creating command line python tools and how these can be configured via argparse and entry points in the setup.py module.
+
+## Test plan
+
+- An outline of the main types of test that are expected to be covered by a python package development test plan
+
+## Running an application
+
+- Overview of different methods available to run a python system, from simple module calls to installed command line applications.
+
+## Sphinx documention
+
+- Description of the setup of the Sphinx documentation pages and an outline of the steps required for editing and setup.
+
+## Sharing a python package
+
+- Listing of the options for sharing a python package for use either by end users or to be installed and used by other packages
+
+## Linking packages
+
+- Details how a package can be installed as a dependency requirement of another python package.
+
+## Multi package repos
+
+- The pros and cons of hosting single versus multiple python packages within a single repo.
+
+## Appendix
+
+A range of supplementary info, resource links and decision and learning logs
+
+- Terminology 
+  - Definition of key terms
+
+- Package directory structure
+  - Resource links
+
+- Naming conventions
+  - Resource links
+
+- Testing
+  - Resource links
+
+- Decision log
+  - A record of key decisions made during development of the system
+
+- Learning log
+  - Key lessons and experiences learned during system development
+
+
 
 
