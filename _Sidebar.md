@@ -25,7 +25,7 @@
 
 [Code quality and style](Code-quality-and-style)
 
-[Workflows (Pipelines)(Workflows-(Pipelines))
+[Workflows (Pipelines)](Workflows-(Pipelines))
 
 [Creating a release](Creating a release)
 
