@@ -21,6 +21,10 @@
 
 [Testing](Testing)
 
+# Template use
+
+[Template use](Template-use)
+
 # Management
 
 [Software requirements](Software-requirements)
