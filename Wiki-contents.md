@@ -28,13 +28,6 @@ This section contains pages targeted at developers working on the project or pot
 - PyCharm setup
   - Notes on setting up PyCharm for development use
 
-- Template use
-  - Notes on creating a new project using the repo templates
-  - This is WIP, and will cover:
-    - Creating the GitHub pages branch
-    - Wiki setup and content
-
-
 - Branch based development
   - Detail of the method used to create feature branches and the process for allowing these to be merged into main / master
 
@@ -53,6 +46,14 @@ This section contains pages targeted at developers working on the project or pot
 
 - Creating a release
   - Process for manual or automated code release
+
+## Template use
+
+- Template use
+  - Notes on creating a new project using the repo templates
+  - This is WIP, and will cover:
+    - Creating the GitHub pages branch
+    - Wiki setup and content
 
 ## Project management
 
