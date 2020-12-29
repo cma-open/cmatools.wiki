@@ -1,6 +1,6 @@
 # Overview
 
-[cma-open repos: purpose and content](cma-open-repos:-purpose-and-content)
+[cma-open repos purpose and content](cma-open-repos-purpose-and-content)
 
 # User Guide
 
