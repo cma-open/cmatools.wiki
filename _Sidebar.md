@@ -7,8 +7,6 @@
 # User Guide
 
 [Installation and use](Installation-and-use)
- 
-[How to install and run the system](How-to-install-and-run-the-system)
 
 
 # Developers
