@@ -1,24 +1,14 @@
-Welcome to the cmatools wiki!
+Welcome to the cma-tools wiki!
 
-This wiki serves two purposes
+This repo was created for **TRAINING USE ONLY** and is associated with the cma-science repo
 
-- documenting the setup, format and content of a typical python package (can be used a reference template)
-- documenting the creation of a range of generic tools for cma science use 
+See the following page for a description of the purpose of this project:
 
-This will include:
+- https://github.com/cma-open/cmatools/wiki/Repo-purpose-and-content
+ 
+A full description of the contents of this wiki is outlined here:
 
-- layout of the main project directories, 
-- layout and content of subdirectories
-- naming of directories/packages/scripts
-- use of config files
-- test structure and subdivisions
-
-The actual "cma-tool" package content is for training purposes
-This will hold a range of simple functionality intended to be used by other cma projects.
-
-In order to illustrate system applications the package will also include simple application or command line functionality
-
-(This will later be removed and added to the cma-science repo, so this cma-tool repo exists simply as a resource for commonly used tools) 
+- https://github.com/cma-open/cmatools/wiki/Wiki-contents
 
 
 
