@@ -1,6 +1,6 @@
 # Overview
 
-[Repo purpose and content](Repo-purpose-and-content)
+[Purpose and content](Purpose-and-content)
 
 [Wiki contents](Wiki-contents)
 
