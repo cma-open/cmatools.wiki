@@ -40,7 +40,7 @@
 
 [cmascience requirements](cmascience-requirements)
 
-[cmatools requirements(cmatools-requirements)
+[cmatools requirements](cmatools-requirements)
 
 [GitHub setup and use](GitHub-setup-and-use)
 
