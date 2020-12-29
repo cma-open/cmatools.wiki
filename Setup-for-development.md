@@ -83,10 +83,9 @@ The repo is now available for use and development
 - https://github.com/cma-open/cmatools/blob/master/bin/environment.yml
 
 - Run this script to create a local isolated conda environment
-- From within the bin directory
+- From within the scripts directory
 
 ``` code-block:: bash
-
   chmod +x create-cmatools-conda-environment.sh
  ./create-cmatools-conda-environment.sh
 ```
@@ -95,22 +94,13 @@ The repo is now available for use and development
 - Confirm the conda environments that are currently available
 
 ``` .. code-block:: bash
-
  conda info --envs
 ```
 
 - Confirm the installed packages within the active environment
 
 ``` .. code-block:: bash
-
   conda list
-```
-
-- In any situation where the conda environment needs to be removed and re-installed, use
-
-``` .. code-block:: bash
-
- conda remove --name your_env_name --all
 ```
 
 ## Activate the conda environment
@@ -118,7 +108,6 @@ The repo is now available for use and development
 Check the currently available environments, then activate the desired environment
 
 ``` .. code-block:: bash
-
  conda info --envs
  conda activate cmatools-env
 ```
@@ -130,17 +119,15 @@ When the conda environment is activated then any installation will occur into th
 - Change directory into the main project directory, then run setup
 
 ``` .. code-block:: bash
-
   cd ..
   pip install -e .
 ```
 
 ## Run all tests
 
-After installing the code and at regular points during development full unit tests can be run with the following script
+After installing the code, and at regular points during development, a tests can be run with the following script
 
 ``` .. code-block:: bash
-
  cd bin
  chmod +x runtests.sh
  ./runtests.sh
