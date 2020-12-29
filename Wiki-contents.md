@@ -1,6 +1,6 @@
 ## Overview
 
-- Repo purpose and content
+- Purpose and content
   - A description of the purpose of both the cma-tools and cma-science repos and how they can be used as templates to create new code repos
 
 - Wiki contents
