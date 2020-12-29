@@ -53,16 +53,12 @@
 
  [Terminology](Terminology)
 
- [1 Layout and structure](1-Layout-and-structure)
+ [(Python package directory structure)]((Python-package-directory-structure))
 
  [2 Naming conventions](2-Naming-conventions)
 
  [3 Testing](3-Testing)	
 
-# Decision log
-
-[Decision log](Decision-log)
-
-# Learning log
+ [Decision log](Decision-log)
 
  [Learning log](Learning-log)
