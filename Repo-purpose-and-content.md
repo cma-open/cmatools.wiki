@@ -14,7 +14,7 @@ These are intended to work as follows
 
 - cma-science
   - Illustrates a basic functional python project that could be used as a base for development of a science based project repo 
-  - Examples include the creation a new command line science analysis tool
+  - Examples include the creation of a new command line science analysis tool
   - Illustrates how dependencies can be automatically available from other repos, such as cma-tools
 
 - Workflows
