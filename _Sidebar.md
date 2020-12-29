@@ -2,6 +2,8 @@
 
 [cma-open repos purpose and content](cma-open-repos-purpose-and-content)
 
+[wiki contents](wiki-contents)
+
 # User Guide
 
 [Installation and use](Installation-and-use)
