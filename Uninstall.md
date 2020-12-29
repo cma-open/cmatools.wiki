@@ -6,29 +6,36 @@ Various options are available to remove the package and then re-install for test
 This script runs pip uninstall and then removes the local build and .egg-info directories
 
 ``` .. code-block:: bash
-
- cd bin
+ cd scripts/uninstall
  chmod +x uninstall-cmatools.sh
  ./uninstall-cmatools.sh
 ```
 
-## To delete the current named conda environment
+## To remove the current named conda environment
 
 To completely remove the current named environment ready to begin a fresh installation:
 
 ``` .. code-block:: bash
 
- cd bin
- chmod +x delete-conda-env.sh
- ./delete-conda-env.sh
+ cd scripts/conda
+ chmod +x remove-conda-env.sh
+ ./remove-conda-env.sh
 ```
 
-## To update python package that are present in the conda environment
+## To update the python packages that are present in the conda environment
 
-Check that the python packages you wish to use are present on conda-forge, and the correct reference package name to use 
-Edit the list of packages present in the following file 
+Check that the python packages you wish to use are present on conda-forge, and the correct reference package name to use, then edit the list of packages present in the following file 
 
 ``` .. code-block:: bash
+ environment.yml 
+```
 
- cmatools/bin/environment.yml 
+## To delete the installation of miniconda
+
+To completely delete miniconda, e.g. ready to begin a fresh installation:
+
+``` .. code-block:: bash
+ cd scripts/conda
+ chmod +x delete-miniconda-from-system.sh
+ ./delete-miniconda-from-system.sh
 ```
