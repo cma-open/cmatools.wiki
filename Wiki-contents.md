@@ -22,7 +22,7 @@ This section contains pages targeted at developers working on the project or pot
 - System tests
   - How to run and re-un the system tests post installation and during development
 
-- Uninstall / re-install
+- Uninstall
   - Notes on the process and helper scripts used to uninstal and re-install the system for testing
 
 - PyCharm setup
