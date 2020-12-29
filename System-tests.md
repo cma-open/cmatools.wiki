@@ -6,7 +6,7 @@ All tests can be called with:
  cd scripts
  cd tests
  chmod +x test.sh
- ./tests.sh
+ ./test.sh
 ``` 
 
 Alternatively tests can be called by type:
@@ -15,5 +15,5 @@ Alternatively tests can be called by type:
  cd scripts
  cd tests
  chmod +x test-integration.sh
- ./tests.sh
+ ./test-integration.sh
 ``` 
