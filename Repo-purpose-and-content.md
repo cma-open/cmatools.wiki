@@ -6,7 +6,7 @@ These are intended to work as follows
 
 - Both repos
   - Can be used as examples of the layout and content of a typical, basic, python package
-  - Can be used as a "template" from which the user can create a new repo with this existing content and files - acting as a quick start content on wich to base the development of a new project  
+  - Can be used as a "template" from which the user can create a new repo with this existing content and files - acting as a quick start content on which to base the development of a new project  
 
 - cma-tools
   - Illustrates how a repo can be created to hold commonly used tools, functions, or scripts that can be useful accross a wide range of other projects
