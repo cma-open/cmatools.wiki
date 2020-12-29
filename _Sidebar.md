@@ -27,7 +27,7 @@
 
 [Workflows (Pipelines)](Workflows-(Pipelines))
 
-[Creating a release](Creating a release)
+[Creating a release](Creating-a-release)
 
 
 # Template use
