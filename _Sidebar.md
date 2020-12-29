@@ -17,6 +17,8 @@
 
 [Uninstall](Uninstall)
 
+[PyCharm setup](PyCharm-setup)
+
 [Testing](Testing)
 
 # Management
