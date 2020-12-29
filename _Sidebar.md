@@ -61,6 +61,10 @@
 
  [3 Testing](3-Testing)	
 
-# Learning
+# Decision log
 
- [Log](Log)
+[Decision log](Decision-log)
+
+# Learning log
+
+ [Learning log](Learning-log)
