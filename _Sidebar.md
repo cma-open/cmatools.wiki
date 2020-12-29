@@ -9,7 +9,7 @@
 [Installation and use](Installation-and-use)
 
 
-# Developers
+# Developer's Guide
 
 [Setup for development](Setup-for-development)
 
