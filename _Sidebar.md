@@ -53,7 +53,7 @@
 
  [Terminology](Terminology)
 
- [(Python package directory structure)]((Python-package-directory-structure))
+ [(Python package directory)]((Python-package-structure))
 
  [2 Naming conventions](2-Naming-conventions)
 
