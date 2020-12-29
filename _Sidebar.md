@@ -13,6 +13,8 @@
 
 [Setup for development](Setup-for-development)
 
+[System tests](system-tests)
+
 [Uninstall](Uninstall)
 
 [Testing](Testing)
