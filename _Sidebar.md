@@ -1,8 +1,8 @@
 # Overview
 
-[cma-open repos purpose and content](cma-open-repos-purpose-and-content)
+[Repo purpose and content](Repo-purpose-and-content)
 
-[wiki contents](wiki-contents)
+[Wiki contents](Wiki-contents)
 
 # User Guide
 
