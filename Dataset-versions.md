@@ -9,6 +9,11 @@ To ensure quality control and replicability scientific software systems and resu
 - Maintain a close association between python package version and dataset version
 - Name and version the dataset the same as the python package version
 
+e.g.
+
+  Package              Dataset
+  geospatial 1.2.0     geospatial 1.2.0
+  
 
 ## Python packages:  several output datasets
 
@@ -16,5 +21,14 @@ To ensure quality control and replicability scientific software systems and resu
 - It may be preferable for the package to be named differently, such as to reflect the generic processing method, and the output datasets then named seperately to avoid confusion
 - Whilst the datsets could be named seperately they could be versioned by the parent python package, to ensure the creatino of the dataset is traceable and able to be re-created 
 - A version metadata file should be maintained to track the linkage between package version and dataset version
+
+e.g.
+
+  Package              Dataset-land     Dataset-marine
+  geospatial 1.2.0     land 1.2.0       marine 1.2.0
+
+
+
+
 
 
