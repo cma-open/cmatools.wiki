@@ -31,7 +31,7 @@
 ## What to review?
 
 - We will follow this review guidance (bearing in mind limitations with current project team size)
-https://github.com/metoppv/improver/wiki/Guidance-for-Reviewing-Code
+- https://github.com/metoppv/improver/wiki/Guidance-for-Reviewing-Code
 
 ***
 
