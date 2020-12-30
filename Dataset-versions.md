@@ -11,8 +11,8 @@ To ensure quality control and replicability scientific software systems and resu
 
 e.g.
 
-  Package              Dataset
-  geospatial 1.2.0     geospatial 1.2.0
+  - Package: geospatial 1.2.0 
+  - Dataset: geospatial 1.2.0
   
 
 ## Python packages:  several output datasets
@@ -24,11 +24,8 @@ e.g.
 
 e.g.
 
-  Package              Dataset-land     Dataset-marine
-  geospatial 1.2.0     land 1.2.0       marine 1.2.0
-
-
-
-
+  - Package:        geospatial 1.2.0 
+  - Dataset-land:   land 1.2.0
+  - Dataset-marine: marine 1.2.0
 
 
