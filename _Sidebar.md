@@ -45,6 +45,8 @@
 
 [cmatools requirements](cmatools-requirements)
 
+[System architecture](System-architecture)
+
 [GitHub setup and use](GitHub-setup-and-use)
 
 [Code quality](Code-quality)
