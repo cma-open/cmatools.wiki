@@ -47,13 +47,13 @@
 
 [Code quality](Code-quality)
 
-# Python package
+# Python package development
 
  [Assumptions and context](Assumptions-and-context)
 
  [Development environment](Development-environment)
 
- [Layout and structure](Layout-and-structure)
+ [Package directory structure](Package-directory-structure)
 
  [Naming conventions](Naming-conventions)
 
