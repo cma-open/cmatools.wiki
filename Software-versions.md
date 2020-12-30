@@ -21,11 +21,16 @@ Given a version number MAJOR.MINOR.PATCH
 
 Examples:
 
-- geospatial.0.0.1        Development code
-- geospatial.0.0.1-alpha  Development code - first testing release
-- geospatial.0.0.2-beta   Development code - user acceptance testing, e.g. with range of project partners
-- geospatial.0.3.2-rc     Near stable code - 
-- geospatial.1.0.0        Stable production code (full software relase)
+- geospatial.0.0.1        
+    - Development code
+- geospatial.0.0.1-alpha  
+    - Development code - first testing release
+- geospatial.0.0.2-beta   
+    - Development code - user acceptance testing, e.g. with range of project partners
+- geospatial.0.3.2-rc     
+    - Near stable code - 
+- geospatial.1.0.0        
+    - Stable production code (full software relase)
 
 
 
