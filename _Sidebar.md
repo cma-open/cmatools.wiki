@@ -90,7 +90,7 @@
 
 # References
 
- [(package directory structure)]((Package-directory-structure))
+ [(Package directory structure)]((Package-directory-structure))
 
  [(Naming conventions)]((Naming-conventions))
 
