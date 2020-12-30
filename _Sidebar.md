@@ -81,11 +81,11 @@
 
  [Terminology](Terminology)
 
- [(Python package directory)]((Python-package-structure))
+ [(package directory structure)]((Package-directory-structure))
 
- [2 Naming conventions](2-Naming-conventions)
+ [(Naming conventions)]((Naming-conventions))
 
- [3 Testing](3-Testing)	
+ [(Testing)]((Testing))	
 
  [Config log](Config-log)
 
