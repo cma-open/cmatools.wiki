@@ -90,37 +90,35 @@ Notes relating to the generic development of Python packages. These pages also g
 - Package directory structure
   - Listing of the key directories within the template python package and notes on content, format and options
  
-## Naming conventions
+- Naming conventions
+  - Description and examples of python naming conventions, e.g for functions, classses, variables
 
-- Description and examples of python naming conventions, e.g for functions, classses, variables
+- Software versions
+  - Outline of software system versioning
 
-## Command line tools
+- Dataset versions
+  - Comparing software system and dataset version conventions
 
-- A description of options for creating command line python tools and how these can be configured via argparse and entry points in the setup.py module.
+- Command line tools
+  - A description of options for creating command line python tools and how these can be configured via argparse and entry points in the setup.py module.
 
-## Test plan
+- Testing
+  - An outline of the main types of test that are expected to be covered by a python package development test plan
 
-- An outline of the main types of test that are expected to be covered by a python package development test plan
+- Running an application
+  - Overview of different methods available to run a python system, from simple module calls to installed command line applications.
 
-## Running an application
+- Sphinx documention
+  - Description of the setup of the Sphinx documentation pages and an outline of the steps required for editing and setup.
 
-- Overview of different methods available to run a python system, from simple module calls to installed command line applications.
+- Sharing a python package
+  - Listing of the options for sharing a python package for use either by end users or to be installed and used by other packages
 
-## Sphinx documention
+- Linking packages
+  - Details how a package can be installed as a dependency requirement of another python package.
 
-- Description of the setup of the Sphinx documentation pages and an outline of the steps required for editing and setup.
-
-## Sharing a python package
-
-- Listing of the options for sharing a python package for use either by end users or to be installed and used by other packages
-
-## Linking packages
-
-- Details how a package can be installed as a dependency requirement of another python package.
-
-## Multi package repos
-
-- The pros and cons of hosting single versus multiple python packages within a single repo.
+- Multi package repos
+  - The pros and cons of hosting single versus multiple python packages within a single repo.
 
 ## Appendix
 
@@ -137,6 +135,9 @@ A range of supplementary info, resource links and decision and learning logs
 
 - Testing
   - Resource links
+
+- Config log
+  - List of config options selected for associated packages, testing, etc during development
 
 - Decision log
   - A record of key decisions made during development of the system
