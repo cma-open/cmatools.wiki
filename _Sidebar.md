@@ -15,6 +15,8 @@
 
 [System tests](System-tests)
 
+[Test plan](Test-plan)
+
 [Uninstall](Uninstall)
 
 [PyCharm setup](PyCharm-setup)
