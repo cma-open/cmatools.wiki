@@ -71,6 +71,9 @@ Notes relating to general project management, rather than code development
 - cmatools requirements
   - The software requirements used to build the cmatools python package
 
+- System architecture
+  - Using a system architecture terminology and associated diagrams to help design and build the system
+
 - GitHub setup and use
   - A record of how GitHub tools are used for general project management accross Agile "Sprints"
 
