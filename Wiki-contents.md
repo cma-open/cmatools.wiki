@@ -22,6 +22,9 @@ This section contains pages targeted at developers working on the project or pot
 - System tests
   - How to run and re-un the system tests post installation and during development
 
+- Test plan
+  - An outline of the test plan strategy to be used by system testers and developers to ensure high quality code
+
 - Uninstall
   - Notes on the process and helper scripts used to uninstal and re-install the system for testing
 
@@ -61,6 +64,12 @@ Notes relating to general project management, rather than code development
 
 - Software requirements
   - Example categories used to detail the software requirements to which the development team are working 
+
+- cmascience requirements
+  - The software requirements used to build the cmascience python package
+
+- cmatools requirements
+  - The software requirements used to build the cmatools python package
 
 - GitHub setup and use
   - A record of how GitHub tools are used for general project management accross Agile "Sprints"
