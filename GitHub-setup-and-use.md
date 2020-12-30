@@ -8,7 +8,8 @@ The use of commonly named milestones in both repos allows these to be filtered t
 
 The project board is organised with all issues initially stored in the "To Do" column.
 
-As issues are refined and ready for work they are assigned to
+As issues are refined and ready for work they are assigned to a suitable Sprint, e.g.
+
 -  "1. This Sprint" milestone and moved to the "Sprint Ready" column.
 -  Issues then move through the project board columns as work progresses
 -  In progress > review in progress > review approved > Done 
