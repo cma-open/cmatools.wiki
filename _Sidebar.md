@@ -92,3 +92,12 @@
  [Decision log](Decision-log)
 
  [Learning log](Learning-log)
+
+
+# References
+
+ [(package directory structure)]((Package-directory-structure))
+
+ [(Naming conventions)]((Naming-conventions))
+
+ [(Testing)]((Testing))	
