@@ -85,6 +85,8 @@
 
  [3 Testing](3-Testing)	
 
+ [Config log](Config-log)
+
  [Decision log](Decision-log)
 
  [Learning log](Learning-log)
