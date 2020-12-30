@@ -1,0 +1,13 @@
+- Code will follow an agreed code style format to facilitate code review (by allowing users to focus on code function not style)
+- Code will be automatically formatted for style via the auto formatter black (manually or via github workflows)
+- Code will be modular to aid maintenance and code review
+  - Suitable modular limits will be subject to refinement within the dev team
+  - Prompts via PyCharm Code Inspect will identify excessive numbers of parameters 
+  - Maximum lines per function (40) and module (500) will be used to recommend refactoring to aid modularity and ease of review
+- Code will be well commented, self-describing (descriptive variable and function names) and will have docstrings
+- Code will follow Python PEP8
+- Code will follow Python PEP257 for docstrings 
+- Docstrings will follow the Numpy format 
+  - https://numpydoc.readthedocs.io/en/latest/format.html
+  - https://numpydoc.readthedocs.io/en/latest/example.html#example
+  - https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html
