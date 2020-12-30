@@ -79,13 +79,7 @@
 
 # Appendix
 
- [Terminology](Terminology)
-
- [(package directory structure)]((Package-directory-structure))
-
- [(Naming conventions)]((Naming-conventions))
-
- [(Testing)]((Testing))	
+ [Terminology](Terminology)	
 
  [Config log](Config-log)
 
