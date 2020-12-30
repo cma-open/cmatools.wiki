@@ -6,4 +6,7 @@ Key decisions taken during project development
 - Python
   - Targetting development to Python 3.7
 
-
+- Documentation
+  - Selected Sphinx for the documentatino page builder
+  - Selected the Sphinx "read the docs" theme
+  - Using Numpy style for Docstrings
