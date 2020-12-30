@@ -34,7 +34,8 @@
 
 [Template use](Template-use)
 
-# Management
+
+# Project management
 
 [Software requirements](Software-requirements)
 
@@ -55,6 +56,10 @@
  [Layout and structure](Layout-and-structure)
 
  [Naming conventions](Naming-conventions)
+
+ [Software versions](Software-versions)
+
+ [Dataset versions](Dataset-versions)
 
  [Command line tools](Command-lines-tools)
 
