@@ -69,7 +69,9 @@
 	
  [Running an application](Running-an-application)
 
- [Sphinx documentation](Sphinx-documentation)
+ [Sphinx documentation setup](Sphinx-documentation-setup)
+
+ [Documentation page layout](Documentation-pages-layout)
 
  [Sharing a package](Sharing-a-package)
 
