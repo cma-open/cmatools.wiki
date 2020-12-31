@@ -10,3 +10,14 @@ When using PyCharm for development the conda environment must be set in the prje
   - Add an existing conda env
   - Navigate to correct dir, e.g.
   - ~/miniconda3/envs/cmatools-env/bin/python
+
+Set the use of pytest and numpy docstrings
+
+- Select menu: 
+  - File / 
+  - Settings /
+  - Python integrated tools /
+    - Testying; pytest
+    - Docstrings: numpy
+- 
+
