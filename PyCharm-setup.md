@@ -19,5 +19,4 @@ Set the use of pytest and numpy docstrings
   - Python integrated tools /
     - Testying; pytest
     - Docstrings: numpy
-- 
 
