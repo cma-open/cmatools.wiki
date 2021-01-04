@@ -10,5 +10,5 @@ A full description of the contents of this wiki is outlined here:
 
 - https://github.com/cma-open/cmatools/wiki/Wiki-contents
 
-
+View the documentation [here](https://cma-open.github.io/cmatools/docs/build/index.html)
 
