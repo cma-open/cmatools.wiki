@@ -19,6 +19,8 @@
 
 [Uninstall](Uninstall)
 
+[GitHub plugins](GitHub-plugins)
+
 [PyCharm setup](PyCharm-setup)
 
 [Branch based development](Branch-based-development)
