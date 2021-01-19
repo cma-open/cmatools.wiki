@@ -12,4 +12,5 @@ CodeCov
 - Select to apply to all, or only selected repositories
 - Grant access to allow CodeCov to access your Organisation or Personal Account
 - Within CodeCov website configure to add your repositories that you want to allow CodeCov reports
-- 
+- Configure the workflow action (inc correct token, for private repos)
+- CodeCov badg will then be activated and link to the CodeCov website to examine the coverage results
