@@ -1,8 +1,9 @@
+There are many plugins and apps available to integrate with GitHub repos to assist with development.
 
-TODO
+Companies and organisations may have paid subscriptions to such services, but many apps are free for Open Source projects and Public repos.
 
-notes on setup of codecov and codacy
 
+Notes on setup of CodeCov and Codacy
 
 CodeCov
 
@@ -14,3 +15,8 @@ CodeCov
 - Within CodeCov website configure to add your repositories that you want to allow CodeCov reports
 - Configure the workflow action (inc correct token, for private repos)
 - CodeCov badg will then be activated and link to the CodeCov website to examine the coverage results
+
+Codacy
+
+
+
