@@ -59,6 +59,8 @@
 
  [Package directory structure](Package-directory-structure)
 
+ [Package structure examples](Package-structure-examples)
+
  [Naming conventions](Naming-conventions)
 
  [Software versions](Software-versions)
