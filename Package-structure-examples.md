@@ -1,10 +1,34 @@
 Some examples of python package struture within popular python software
 
+GitHub source repos viewed in Jan 2021
+
+### cartopy
+
+The tests directory is a subpackage (with init)
+The tests directory is nested within the main package
+The main package is nested within a lib directory
+
+
+``` bash
+docs
+examples
+lib
+  cartopy
+    modules
+    subpackages
+    tests
+      modules
+      subpackages
+setup.py
+```
+
+
 
 ### numpy
 
 The tests directory is a subpackage (with init)
 The tests directory is nested within the main package
+The main package is at root
 
 ``` bash
 doc
@@ -18,7 +42,7 @@ setup.py
 
 The tests directory is a subpackage (with init)
 The tests directory is nested within the main package 
-The main package is nested within a src/lib directory
+The main package is nested within a lib directory
 
 ``` bash
 docs
@@ -98,6 +122,7 @@ setup.py
 ```
 
 ### pytorch
+
 The tests directory is not a package (no init)
 The tests directory is at rootw
 The main package is at root
@@ -113,6 +138,25 @@ torch (main package)
   subpackages
   modules
 setup.py
+```
+
+### matplotlib
+
+The tests directory is a subpackage (with init)
+The tests directory is nested within the main package
+The main package is nested within a lib directory
+
+``` bash
+doc
+lib
+  matplotlib
+    tests
+  mpl_toolkits
+    subpackages
+    tests
+src
+setup.py
+
 ```
 
 
