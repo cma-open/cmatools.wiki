@@ -17,7 +17,7 @@ In-progress
 - init vs namespace packages
 - setup.py vs pyproject.toml
 
-In-proress refs
+In-progress refs
 - https://setuptools.readthedocs.io/en/latest/userguide/package_discovery.html#namespace-packages
 
 
