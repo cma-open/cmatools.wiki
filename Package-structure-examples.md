@@ -2,6 +2,51 @@ Some examples of python package struture within popular python software
 
 GitHub source repos viewed in Jan 2021
 
+- Sample project
+- Libaries
+- Applications
+
+### setuptools
+
+### poetry
+
+
+### pip (application)
+https://github.com/pypa/pip
+
+The tests directory is a package (with init)
+The tests directory is at root
+The main package is nested within a src directory
+
+```bash
+docs
+src
+   pip
+     subpackages
+     modules
+tests
+setup.py
+
+```
+
+
+### sampleproject
+https://github.com/pypa/sampleproject
+
+The tests directory is a package (with init)
+The tests directory is at root
+The main package is nested within a src directory
+
+```bash
+data
+src
+  sample
+tests
+setup.py
+```
+
+
+
 ### datashader
 
 The tests directory is a subpackage (with init)
