@@ -2,6 +2,69 @@ Some examples of python package struture within popular python software
 
 GitHub source repos viewed in Jan 2021
 
+### datashader
+
+The tests directory is a subpackage (with init)
+The tests directory is nested within the main package
+The main package is at root
+
+``` bash
+datashader
+  subpackages
+  tests
+  modules
+docs
+examples
+setup.py
+```
+
+### xarray
+
+The tests directory is a subpackage (with init)
+The tests directory is nested within the main package
+The main package is at root
+
+``` bash
+doc
+xarray
+  subpackages
+  modules
+  tests
+setup.py
+```
+
+### panderas
+
+The tests directory is a package (with init)
+The tests directory is at root
+The main package is at root
+
+``` bash
+docs
+pandera
+  modules
+scripts
+tests
+setup.py
+```
+
+### scikit learn
+
+The tests directory is a subpackage (with init)
+The tests directory is nested within the main package
+The main package is at root
+
+``` bash
+doc
+examples
+sklearn
+  subpackages
+  modules
+  tests
+setup.py
+```
+
+
 ### cartopy
 
 The tests directory is a subpackage (with init)
