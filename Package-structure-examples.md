@@ -3,10 +3,14 @@ Some examples of python package struture within popular python software
 GitHub source repos viewed in Jan 2021
 
 - Sample project
+- Simple module
+- Package
+- Package with subpackages
 - Libaries
-- Applications
+- Application 
 
 ### setuptools
+https://github.com/pypa/setuptools
 
 ### poetry
 
