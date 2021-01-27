@@ -11,3 +11,14 @@ Prompts and reminders of learning events during development
 
 - Python string formatting
   - Using f strings, as the current preferred formatter
+
+
+In-progress
+- init vs namespace packages
+- setup.py vs pyproject.toml
+
+In-proress refs
+- https://setuptools.readthedocs.io/en/latest/userguide/package_discovery.html#namespace-packages
+
+
+
