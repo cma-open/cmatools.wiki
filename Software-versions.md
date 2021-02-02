@@ -50,7 +50,11 @@ Examples:
     - Expected to be built and run on a production environment with full data inputs, correct ouput locations
 
 
+***
 
+https://datasift.github.io/gitflow/Versioning.html
+https://stackoverflow.com/questions/27185317/versioning-on-development-and-release-branches-git-flow
+https://levelup.gitconnected.com/semantic-versioning-with-git-flow-and-the-marvelous-way-to-go-there-b9f97b90455c
 
 
 
