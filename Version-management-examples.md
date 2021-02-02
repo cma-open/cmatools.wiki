@@ -5,7 +5,7 @@ Version management may differs for software likely to be distributed via package
 
 ### Dash "Dash is a productive Python framework for building web analytic applications"  
  - https://github.com/plotly/dash
- - version.py file holds the version number, e.g. '__version__' = "1.19.0"
+ - version.py file holds the version number, e.g. `__version__ = "1.19.0"`
  - This is read in by setup.py at installation
 
 ### DVC "An open-source tool for data science and machine learning projects"  
