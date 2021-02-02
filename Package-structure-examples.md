@@ -9,15 +9,25 @@ The way these python system have been structured is noted below, along with use 
 
 ***
 
+Possible categories include:
+
 - Sample project
 - Simple module
+- Command-line tool / Command-line application
+- Application / App
 - Package
 - Package with subpackages
 - Libaries
-- Application 
 - Frameworks (e.g. dash)
 
 ***
+
+The main repos checked to inform package structure for shareable packages, libraries, comman dline tools and applications were:
+
+- iris
+-   
+
+
 
 ### Dash (framework) https://github.com/plotly/dash
 
@@ -38,20 +48,70 @@ setup.py
 - The main package is at root
 - The test package is not installed by setup.py (   packages=find_packages(exclude=["tests*"]),   )
 - Users cannot run the tests after installation
+ 
+
+### DVC (command-line tool / application) https://github.com/iterative/dvc
+
+```bash
+dvc
+  subpackages
+  modules
+  version.py
+tests
+  func
+  remotes
+  unit
+setup.py
+```
+
+- The tests directory is a package (with init)
+- The tests directory is at root
+- The main package is at root
+- The test package is not installed by setup.py (   packages=find_packages(exclude=["tests*"]),   )
+- Users cannot run the tests after installation
 
 
-### setuptools
-https://github.com/pypa/setuptools
+### setuptools (command line tool / application)  https://github.com/pypa/setuptools
 
-### poetry
+```bash
+docs
+setuptools
+  modules
+  subpackages
+  tests
+setup.py
+```
+
+- The tests directory is a subpackage (with init)
+- The tests directory is nested within the main package
+- The main package is at root
 
 
-### pip (application)
-https://github.com/pypa/pip
+### poetry (tool / application) https://github.com/python-poetry/poetry
 
-The tests directory is a package (with init)
-The tests directory is at root
-The main package is nested within a src directory
+```bash
+docs
+poetry
+  subpackages
+  modules
+  __version.py__
+tests
+  subdirectories
+pyproject.toml
+```
+
+- The tests directory is a subpackage (with init)
+- The tests directory is at root
+- The main package is at root
+
+***
+
+
+### pip (application) command line tool / application) https://github.com/pypa/pip
+
+- The tests directory is a package (with init)
+- The tests directory is at root
+- The main package is nested within a src directory
 
 ```bash
 docs
