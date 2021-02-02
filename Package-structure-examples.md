@@ -22,10 +22,11 @@ Possible categories include:
 
 ***
 
-The main repos checked to inform package structure for shareable packages, libraries, comman dline tools and applications were:
+The main repos checked to inform package structure for shareable packages, libraries, command line tools and applications were:
 
-- iris
--   
+- iris, catropy, matplotlib
+- pip, pytest, 
+- dash, dvc, poetry 
 
 
 
