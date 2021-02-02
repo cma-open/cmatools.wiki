@@ -52,9 +52,9 @@ Examples:
 
 ***
 
-https://datasift.github.io/gitflow/Versioning.html
-https://stackoverflow.com/questions/27185317/versioning-on-development-and-release-branches-git-flow
-https://levelup.gitconnected.com/semantic-versioning-with-git-flow-and-the-marvelous-way-to-go-there-b9f97b90455c
+- https://datasift.github.io/gitflow/Versioning.html
+- https://stackoverflow.com/questions/27185317/versioning-on-development-and-release-branches-git-flow
+- https://levelup.gitconnected.com/semantic-versioning-with-git-flow-and-the-marvelous-way-to-go-there-b9f97b90455c
 
 
 
