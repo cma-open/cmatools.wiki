@@ -15,6 +15,7 @@ Aim 2:
 ### Software use and user inputs
 
 - Software mainly intended to be used as a dependency, called from other python package
+- The system is expected to be accessed from a source archive (GitHub/GitLab) as a distribution package, rather than via  PyPi or conda etc
 
 
 ### User level
