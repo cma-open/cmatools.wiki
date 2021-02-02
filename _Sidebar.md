@@ -98,6 +98,8 @@
 
 # References
 
+ [(Climate dataset repos)]((Climate-dataset-repos))
+
  [(Package directory structure)]((Package-directory-structure))
 
  [(Naming conventions)]((Naming-conventions))
