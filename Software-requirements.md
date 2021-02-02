@@ -25,12 +25,14 @@ Aim 4
 
 ### Software use and user inputs
 
-State the situation where the system wil be used and how the user will interact with the system, e.g.
+State the situation where the system will be used and how the user will interact with the system, e.g.
 
 - Software to be run via command line calls, via linux
 - User editable config to define input data sources and analysis options
-- User editable config setting tobe submitted by file, rather than manual terminal input
+- User editable config setting to be submitted by file, rather than manual terminal input
 - User settings to be captured via logging of each analysis run
+
+Although initial requirements building documents should not list solutions it may be useful for python projects to consider what type of solution a user may expect. For example, are users simple end-users of an isolated application or an installed python package? or would they require a system that could be imported and integrated with their code or other system, e.g. via modules, packages? Related to this may be any requirements of the user to be able to test and confirm behaviour of the system , e.g. after installation, or if this were not required and assumed as done only as part of the system development and release.   
 
 ### User level (intended audience)
 
