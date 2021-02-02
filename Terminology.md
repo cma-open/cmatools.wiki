@@ -1,10 +1,40 @@
+Interchangeable terms
 
-module - A python file containing functionality such as simple procedural script statements or defined functions
-       - modules can be easily imported into other modules, allowing re-use
+Many python terms are often used interchangeably, additionally with installed python system there may be the additional factor that a software system may fullfill different uses and could be classified under different terms, e.g. as a stand alone application, a command line tool, and also serve as a library for use by other packages
 
-package - A python package refers to an organised collection of python modules within a directory. 
-        - These may be organised into subpackages.
-        - Typically these deliver related functionality and allow an entire package to be imported for use into other modules 
+Many terms are usefully defined here https://packaging.python.org/glossary/
+ 
+***
 
-libary - Not typically used for user generated or developed python code. 
-       - However the "python standard libary" refers to the range of built-in modules that are installed when python is installed
+- distribution package
+  - see https://packaging.python.org/glossary/#term-Distribution-Package
+  - "A versioned archive file that contains Python packages, modules, and other resource files that are used to distribute a Release. 
+  - The archive file is what an end-user will download from the internet and install."
+
+- import package
+  - see https://packaging.python.org/glossary/#term-Import-Package
+  - "A Python module which can contain other modules or recursively, other packages"
+  - "An import package is more commonly referred to with the single word “package” "
+
+- libary 
+  - Not typically officially used to refer to developer generated python code. 
+  - However the "python standard libary" refers to the range of built-in modules that are installed when python is installed
+
+- module 
+  - A python file containing functionality such as simple procedural script statements or defined functions
+  - modules can be easily imported into other modules, allowing re-use
+
+- package 
+  - A python package refers to an organised collection of python modules within a directory. 
+  - These may be organised into subpackages.
+  - Typically these deliver related functionality and allow an entire package to be imported for use into other modules 
+
+- project
+  - see https://packaging.python.org/glossary/#term-Project
+  - "A library, framework, script, plugin, application, or collection of data or other resources, or some combination thereof that is intended to be packaged into a Distribution."
+
+- release
+  - see https://packaging.python.org/glossary/#term-Release
+  - "A snapshot of a Project at a particular point in time, denoted by a version identifier"
+
+
