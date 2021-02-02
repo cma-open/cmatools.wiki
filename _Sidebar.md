@@ -65,6 +65,8 @@
 
  [Software versions](Software-versions)
 
+ [Version managment examples](Version-management-examples)
+
  [Dataset versions](Dataset-versions)
 
  [Command line tools](Command-lines-tools)
