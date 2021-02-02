@@ -5,7 +5,7 @@ Version management may differs for software likely to be distributed via package
 
 ### Dash "Dash is a productive Python framework for building web analytic applications"  
  - https://github.com/plotly/dash
- - version.py file holds the version number, e.g. "__version__ = "1.19.0" "
+ - version.py file holds the version number, e.g. '__version__' = "1.19.0"
  - This is read in by setup.py at installation
 
 ### DVC "An open-source tool for data science and machine learning projects"  
@@ -19,7 +19,7 @@ Version management may differs for software likely to be distributed via package
 
 ### poetry  "poetry is a tool to handle dependency installation as well as building and packaging of Python packages. It only needs one file to do all of that: the new, standardized pyproject.toml. In other words, poetry uses pyproject.toml to replace setup.py, requirements.txt, setup.cfg, MANIFEST.in and the newly added Pipfile."
   - https://github.com/python-poetry/poetry
-  - version file at "poetry/poetry/__version__ = "1.2.0a0" "
+  - version file at poetry/poetry/'__version__' = "1.2.0a0"
   - version set within pyproject.toml  (replaces setup.py)
 
 
