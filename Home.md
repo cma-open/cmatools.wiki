@@ -1,6 +1,6 @@
 Welcome to the cma-tools wiki!
 
-This repo was created for **TRAINING USE ONLY** and is associated with the cma-science repo
+This repo was created for **TRAINING USE ONLY** and is associated with the cmatools and cmascience repos
 
 See the following page for a description of the purpose of this project:
 
