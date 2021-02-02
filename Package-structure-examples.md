@@ -1,6 +1,8 @@
-Some examples of python package struture within popular python software
+## Examples of python package structure
 
 GitHub source repos viewed in Jan 2021
+
+
 
 - Sample project
 - Simple module
@@ -8,6 +10,29 @@ GitHub source repos viewed in Jan 2021
 - Package with subpackages
 - Libaries
 - Application 
+- Frameworks (e.g. dash)
+
+
+Dash (framework)
+https://github.com/plotly/dash
+
+```bash
+dash
+  subpackage
+  modules
+  version.py
+tests
+  assets
+  integration
+  unit
+setup.py
+```
+
+The tests directory is a package (with init)
+The tests directory is at root
+The main package is at root
+
+
 
 ### setuptools
 https://github.com/pypa/setuptools
