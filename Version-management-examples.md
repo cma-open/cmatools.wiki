@@ -2,6 +2,13 @@ Python packages, libraries and frameworks use various processes to manage the ve
 
 Version management may differs for software likely to be distributed via packaged installations from PyPi / pip, conda, or from source install from source archives (GitLab/ GitHub) 
 
+The main repos checked to inform version settings were:
+
+- iris, catropy, matplotlib
+- pip, pytest,
+- dash, dvc, poetry
+
+***
 
 ### Dash "Dash is a productive Python framework for building web analytic applications"  
  - https://github.com/plotly/dash
