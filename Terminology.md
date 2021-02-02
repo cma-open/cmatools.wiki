@@ -12,7 +12,7 @@ Many terms are usefully defined here https://packaging.python.org/glossary/
   - The archive file is what an end-user will download from the internet and install."
 
 - import package
-  - see https://packaging.python.org/glossary/#term-Import-Package
+  - see https://packaging.python.org/glossary/
   - "A Python module which can contain other modules or recursively, other packages"
   - "An import package is more commonly referred to with the single word “package” "
 
@@ -38,5 +38,5 @@ Many terms are usefully defined here https://packaging.python.org/glossary/
   - "A snapshot of a Project at a particular point in time, denoted by a version identifier"
 
 - source archive
- - https://packaging.python.org/glossary/#term-Distribution-Package
+ - https://packaging.python.org/glossary/
  - "An archive containing the raw source code for a Release, prior to creation of a Source Distribution or Built Distribution."
