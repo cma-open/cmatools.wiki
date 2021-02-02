@@ -1,5 +1,16 @@
 This python project is structured as follows
 
+The following package structure was selected based on the system requirements for this type of python package, shareable library, and command line tool system. 
+
+The key decisions were:
+
+- scripts directory for executable (rather than bin)
+  - easy to interpret and aids visual search
+- tests directory at root and configured as a package
+  - facilitates use of tests
+  - easily changed in setup to exclude the tests if users do not require access to tests after install
+  - subdirectories within tests to encourage clear categorisation of test development and ease of visual checks of test coverage during development 
+
 
 ``` bash
   .github
