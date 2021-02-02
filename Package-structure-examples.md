@@ -2,7 +2,12 @@
 
 GitHub source repos viewed in Jan 2021
 
+Python software systems differ greatly in complexity and structure. As projects increase in maturity and support, from a simple module to an advanced framework, a user would expect there to have been an increase in development effort and testing and a typical user may also expect to be more of a simple end-user e.g. without the need to access and run the tests, compared to a user of a module or library who may want to access and run tests and interogate the code more closely.
 
+The way these python system have been structured is noted below, along with use of version.py files and highlighting the use of tests directory at root, a subpackage, and if this is installed for use by users or not. 
+
+
+***
 
 - Sample project
 - Simple module
@@ -12,9 +17,9 @@ GitHub source repos viewed in Jan 2021
 - Application 
 - Frameworks (e.g. dash)
 
+***
 
-Dash (framework)
-https://github.com/plotly/dash
+### Dash (framework) https://github.com/plotly/dash
 
 ```bash
 dash
@@ -28,10 +33,11 @@ tests
 setup.py
 ```
 
-The tests directory is a package (with init)
-The tests directory is at root
-The main package is at root
-
+- The tests directory is a package (with init)
+- The tests directory is at root
+- The main package is at root
+- The test package is not installed by setup.py (   packages=find_packages(exclude=["tests*"]),   )
+- Users cannot run the tests after installation
 
 
 ### setuptools
