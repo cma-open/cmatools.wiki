@@ -37,4 +37,6 @@ Many terms are usefully defined here https://packaging.python.org/glossary/
   - see https://packaging.python.org/glossary/#term-Release
   - "A snapshot of a Project at a particular point in time, denoted by a version identifier"
 
-
+- source archive
+ - https://packaging.python.org/glossary/#term-Distribution-Package
+ - "An archive containing the raw source code for a Release, prior to creation of a Source Distribution or Built Distribution."
