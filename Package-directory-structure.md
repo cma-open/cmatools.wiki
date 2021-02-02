@@ -4,7 +4,7 @@ The following package structure was selected based on the system requirements fo
 
 The key decisions were:
 
-- scripts directory for executable (rather than bin)
+- scripts directory for executables (rather than bin)
   - easy to interpret and aids visual search
 - tests directory at root and configured as a package
   - facilitates use of tests
@@ -28,6 +28,7 @@ The key decisions were:
   resources
   scripts
   tests
+    __init__.py
     unit-tests
       subpackage-a
       subpackage-b
@@ -38,6 +39,7 @@ The key decisions were:
   README.md
   environment.yml
   setup.py
+  version.py
 ```
 
 ## .github
