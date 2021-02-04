@@ -1,6 +1,6 @@
 Interchangeable terms
 
-Many python terms are often used interchangeably, additionally with installed python system there may be the additional factor that a software system may fullfill different uses and could be classified under different terms, e.g. as a stand alone application, a command line tool, and also serve as a library for use by other packages
+Many python terms are often used interchangeably, additionally with installed python systems there may be the additional factor that a software system may fullfill different uses and could be classified under several different terms, e.g. as a stand alone application, a command line tool, and also serve as a library for use by other packages
 
 Many terms are usefully defined here https://packaging.python.org/glossary/
  
@@ -19,6 +19,8 @@ Many terms are usefully defined here https://packaging.python.org/glossary/
 - libary 
   - Not typically officially used to refer to developer generated python code. 
   - However the "python standard libary" refers to the range of built-in modules that are installed when python is installed
+  - Additionally several python project refer to project code as shared libraries, meaning a python package being imported and use in another system
+  - Some setup tools also use the term `lib` when naming subdirectories within a python package structure 
 
 - module 
   - A python file containing functionality such as simple procedural script statements or defined functions
