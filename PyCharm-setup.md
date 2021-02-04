@@ -1,6 +1,6 @@
-When using PyCharm for development the conda environment must be set in the prject interpreter
+When using PyCharm for development the conda environment must be set in the project interpreter
 
-- After conda has been setup ready for developent
+- After conda has been setup ready for development
 - In PyCharm, add the correct conda env as project interpretor
 - Select menu: 
   - File / 
@@ -17,6 +17,6 @@ Set the use of pytest and numpy docstrings
   - File / 
   - Settings /
   - Python integrated tools /
-    - Testying; pytest
+    - Testing; pytest
     - Docstrings: numpy
 
