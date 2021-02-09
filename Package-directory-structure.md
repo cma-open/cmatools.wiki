@@ -6,11 +6,17 @@ The key decisions were:
 
 - scripts directory for executables (rather than bin)
   - easy to interpret and aids visual search
+
 - tests directory at root and configured as a package
   - facilitates use of tests
   - easily changed in setup to exclude the tests if users do not require access to tests after install
   - subdirectories within tests to encourage clear categorisation of test development and ease of visual checks of test coverage during development 
 
+- main package nested within a "lib" directory
+  - 
+
+
+***
 
 ``` bash
   .github
