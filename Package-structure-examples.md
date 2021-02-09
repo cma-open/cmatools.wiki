@@ -4,8 +4,7 @@ GitHub source repos viewed in Jan 2021
 
 Python software systems differ greatly in complexity and structure. As projects increase in maturity and support, from a simple module to an advanced framework, a user would expect there to have been an increase in development effort and testing and a typical user may also expect to be more of a simple end-user e.g. without the need to access and run the tests, compared to a user of a module or library who may want to access and run tests and interogate the code more closely.
 
-The way these python system have been structured is noted below, along with use of version.py files and highlighting the use of tests directory at root, a subpackage, and if this is installed for use by users or not. 
-
+The way that a variety of python systems have been structured is noted below, along with notes on the use of version.py files and highlighting the use of the "tests" directory at root, or as a subpackage, and if this is installed for use by users or not. 
 
 ***
 
@@ -28,7 +27,14 @@ The main repos checked to inform package structure for shareable packages, libra
 - pip, pytest, 
 - dash, dvc, poetry 
 
+The summary python strutures chosen for this cmatools project, following assessment of these repos, were:
 
+- Tests directory as a package (with init)
+- Tests directory at root
+- The main package is nested within a lib/src directory
+- Users will be able to run the tests after installation
+
+***
 
 ### Dash (framework) https://github.com/plotly/dash
 
@@ -43,7 +49,6 @@ tests
   unit
 setup.py
 ```
-
 - The tests directory is a package (with init)
 - The tests directory is at root
 - The main package is at root
@@ -64,7 +69,6 @@ tests
   unit
 setup.py
 ```
-
 - The tests directory is a package (with init)
 - The tests directory is at root
 - The main package is at root
@@ -82,7 +86,6 @@ setuptools
   tests
 setup.py
 ```
-
 - The tests directory is a subpackage (with init)
 - The tests directory is nested within the main package
 - The main package is at root
@@ -100,19 +103,13 @@ tests
   subdirectories
 pyproject.toml
 ```
-
 - The tests directory is a subpackage (with init)
 - The tests directory is at root
 - The main package is at root
 
 ***
 
-
 ### pip (application) command line tool / application) https://github.com/pypa/pip
-
-- The tests directory is a package (with init)
-- The tests directory is at root
-- The main package is nested within a src directory
 
 ```bash
 docs
@@ -122,16 +119,12 @@ src
      modules
 tests
 setup.py
-
 ```
+- The tests directory is a package (with init)
+- The tests directory is at root
+- The main package is nested within a src directory
 
-
-### sampleproject
-https://github.com/pypa/sampleproject
-
-The tests directory is a package (with init)
-The tests directory is at root
-The main package is nested within a src directory
+### sampleproject  https://github.com/pypa/sampleproject
 
 ```bash
 data
@@ -140,14 +133,12 @@ src
 tests
 setup.py
 ```
-
+- The tests directory is a package (with init)
+- The tests directory is at root
+- The main package is nested within a src directory
 
 
 ### datashader
-
-The tests directory is a subpackage (with init)
-The tests directory is nested within the main package
-The main package is at root
 
 ``` bash
 datashader
@@ -158,12 +149,12 @@ docs
 examples
 setup.py
 ```
+- The tests directory is a subpackage (with init)
+- The tests directory is nested within the main package
+- The main package is at root
+
 
 ### xarray
-
-The tests directory is a subpackage (with init)
-The tests directory is nested within the main package
-The main package is at root
 
 ``` bash
 doc
@@ -173,12 +164,12 @@ xarray
   tests
 setup.py
 ```
+- The tests directory is a subpackage (with init)
+- The tests directory is nested within the main package
+- The main package is at root
+
 
 ### panderas
-
-The tests directory is a package (with init)
-The tests directory is at root
-The main package is at root
 
 ``` bash
 docs
@@ -188,12 +179,12 @@ scripts
 tests
 setup.py
 ```
+- The tests directory is a package (with init)
+- The tests directory is at root
+- The main package is at root
+
 
 ### scikit learn
-
-The tests directory is a subpackage (with init)
-The tests directory is nested within the main package
-The main package is at root
 
 ``` bash
 doc
@@ -204,14 +195,12 @@ sklearn
   tests
 setup.py
 ```
+- The tests directory is a subpackage (with init)
+- The tests directory is nested within the main package
+- The main package is at root
 
 
 ### cartopy
-
-The tests directory is a subpackage (with init)
-The tests directory is nested within the main package
-The main package is nested within a lib directory
-
 
 ``` bash
 docs
@@ -225,14 +214,12 @@ lib
       subpackages
 setup.py
 ```
-
+- The tests directory is a subpackage (with init)
+- The tests directory is nested within the main package
+- The main package is nested within a lib directory
 
 
 ### numpy
-
-The tests directory is a subpackage (with init)
-The tests directory is nested within the main package
-The main package is at root
 
 ``` bash
 doc
@@ -241,12 +228,12 @@ numpy
   tests
 setup.py
 ```
+- The tests directory is a subpackage (with init)
+- The tests directory is nested within the main package
+- The main package is at root
+
 
 ### iris (scitools)
-
-The tests directory is a subpackage (with init)
-The tests directory is nested within the main package 
-The main package is nested within a lib directory
 
 ``` bash
 docs
@@ -255,15 +242,14 @@ lib
   iris
     subpackages(multiple)
     tests
-
 setup.py
 ```
+- The tests directory is a subpackage (with init)
+- The tests directory is nested within the main package 
+- The main package is nested within a lib directory
+
 
 ### sphinx
-
-The tests directory is a package (with init)
-The main package is at root
-The tests directory is at root
 
 ``` bash
 doc
@@ -271,12 +257,12 @@ sphinx
 tests
 setup.py
 ```
+- The tests directory is a package (with init)
+- The main package is at root
+- The tests directory is at root
+
 
 ### rasterio
-
-The tests directory is a package (with init)
-The main package is at root
-The tests directory is at root
 
 ``` bash
 docs
@@ -288,12 +274,12 @@ scripts
 tests
 setup.py
 ```
+- The tests directory is a package (with init)
+- The main package is at root
+- The tests directory is at root
+
 
 ### pytest
-
-The testing directory is not a package (no init)
-The main package is nested within a src/lib directory
-The testing directory is at root
 
 ``` bash
 doc
@@ -302,19 +288,18 @@ scripts
 src
   pytest
     modules
-  non public pytest
+  non-public pytest
     subpackage
     modules
 testing
 setup.py
 ```
+- The testing directory is not a package (no init)
+- The main package is nested within a src directory
+- The testing directory is at root
 
 
 ### pandas
-
-The tests directory is a subpackage (with init)
-The tests directory is nested within the main package 
-The main package is at root
 
 ``` bash
 doc
@@ -324,13 +309,12 @@ pandas
 scripts
 setup.py
 ```
+- The tests directory is a subpackage (with init)
+- The tests directory is nested within the main package 
+- The main package is at root
+
 
 ### pytorch
-
-The tests directory is not a package (no init)
-The tests directory is at rootw
-The main package is at root
-
 
 ``` bash
 docs
@@ -343,12 +327,12 @@ torch (main package)
   modules
 setup.py
 ```
+- The tests directory is not a package (no init)
+- The tests directory is at root
+- The main package is at root
+
 
 ### matplotlib
-
-The tests directory is a subpackage (with init)
-The tests directory is nested within the main package
-The main package is nested within a lib directory
 
 ``` bash
 doc
@@ -360,8 +344,9 @@ lib
     tests
 src
 setup.py
-
 ```
-
+- The tests directory is a subpackage (with init)
+- The tests directory is nested within the main package
+- The main package is nested within a lib directory
 
 
