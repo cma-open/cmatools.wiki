@@ -8,6 +8,9 @@ The main repos checked to inform version settings were:
 - pip, pytest,
 - dash, dvc, poetry
 
+# WIP - still details to add here
+
+
 ***
 
 ### Dash "Dash is a productive Python framework for building web analytic applications"  
