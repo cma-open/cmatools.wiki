@@ -2,9 +2,11 @@
 
 GitHub source repos viewed in Jan 2021
 
-Python software systems differ greatly in complexity and structure. As projects increase in maturity and support, from a simple module to an advanced framework, a user would expect there to have been an increase in development effort and testing and a typical user may also expect to be more of a simple end-user e.g. without the need to access and run the tests, compared to a user of a module or library who may want to access and run tests and interogate the code more closely.
+Python software systems differ greatly in complexity and structure. As projects increase in maturity and support, from a simple module to an advanced framework, a user would expect there to have been an increase in development effort and testing and a typical user may also be expected to be more of a passive end-user e.g. without the need to access and run the tests, compared to a more active or collaborative user of a module or library who may want to access and run tests and interogate the code more closely.
 
 The way that a variety of python systems have been structured is noted below, along with notes on the use of version.py files and highlighting the use of the "tests" directory at root, or as a subpackage, and if this is installed for use by users or not. 
+
+These notes are mainly for reference and were used when deciding how to structure the training python package project.
 
 ***
 
@@ -23,16 +25,36 @@ Possible categories include:
 
 The main repos checked to inform package structure for shareable packages, libraries, command line tools and applications were:
 
-- iris, catropy, matplotlib
-- pip, pytest, 
+- iris, cartopy, matplotlib
+- pip, pytest, black
 - dash, dvc, poetry 
 
 The summary python strutures chosen for this cmatools project, following assessment of these repos, were:
 
 - Tests directory as a package (with init)
-- Tests directory at root
-- The main package is nested within a lib/src directory
-- Users will be able to run the tests after installation
+- Tests directory nested within the main package (tests as a subpackage)
+- Main package nested within a lib directory
+
+The advantages of this are:
+
+- Users will be able to run the tests after installation but can easily excluded from the install later, if required
+-  
+
+
+
+***
+
+There are various pros and cons of the alternative structures for setting up a python package:
+
+- Tests directory at root, not a package
+  - Useful when end users do not need to access the test suite and therefore installations are minimised
+  - As the tests directory is not a package it is not installed during setup
+- Tests directory at root, as a package
+  - Useful when end users do not need to access the test suite and therefore installations are minimised
+  - This structure typically involves the test package being actively excluded from the installation by setup.py
+  - If installed in site-packages during setup any package named "tests" would cause namespace conflicts
+
+
 
 ***
 
