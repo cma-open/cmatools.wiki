@@ -26,18 +26,31 @@ Testing methods and configuration options include:
 - Structuring the python package to facilitate effective test development and use
 
 Pytest notes:
+- "If no arguments are specified then collection starts from testpaths (if configured) or the current directory. Alternatively, command line arguments can be used in any combination of directories, file names or node ids."
 - "pytest determines a rootdir for each test run which depends on the command line arguments (specified test files, paths) and on the existence of configuration files. The determined rootdir and configfile are printed as part of the pytest header during startup."
 - "rootdir is NOT used to modify sys.path/PYTHONPATH or influence how modules are imported."
 - "If no args are given, pytest collects test below the current working directory and also starts determining the rootdir from there."
 
 
+Some common recommendations, tips and configuration settings are:
 
-Some common recommendations and configuration settings are:
+- Capture common config patterns in a pytest config file https://docs.pytest.org/en/stable/customize.html
+- Use a src based package structure. Pytest Good Practises recomend that if tests are included as a package (e.g. to avoid test name conflicts and available to users after install) then "it is strongly suggested to use a src layout where application root package resides in a sub-directory of your root". "This layout prevents a lot of common pitfalls and has many benefits, which are better explained in this excellent blog post by Ionel Cristian Mărieș."
+- Test installed code to ensure the system will work for end users
+- Automate testing where possible (GitHub actions, CI pipleines etc)
+- Use testing frameworks to drive tests , e.g. Tox, Nox and test against a range of environment to prepare eg for python or dependency version upgrades
+- Run the tests via the --pyargs option, pytest will discover where mypkg is installed and collect tests from there
+```bash
+pytest --pyargs mypkg
+``` 
 
-- capture common config patterns in a pytest config file https://docs.pytest.org/en/stable/customize.html
-- 
+Alternative recommendations, not used in this project
+- https://docs.python-guide.org/writing/structure/
+  - 
 
+Supporting notes
 
-
+- https://docs.pytest.org/en/stable/goodpractices.html
+- https://blog.ionelmc.ro/2014/05/25/python-packaging/#the-structure
  
 
