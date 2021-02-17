@@ -73,7 +73,7 @@
 
  [Testing](Testing)
 
- [Test configuration](Testing-configuration)
+ [Test configuration](Test-configuration)
 	
  [Running an application](Running-an-application)
 
