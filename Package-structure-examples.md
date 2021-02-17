@@ -37,9 +37,22 @@ The summary python strutures chosen for this cmatools project, following assessm
 
 The advantages of this are:
 
-- Users will be able to run the tests after installation but can easily excluded from the install later, if required
--  
+- Users will be able to run the tests after installation but also these can easily excluded from the install later, if required
+- Testing will be focussed on installed code, rather than accidental testing of local source code
 
+Advice based on these main sources
+- https://docs.pytest.org/en/stable/goodpractices.html
+  - For "Tests outside application code layout" the tests dir can be a simple directory or a package. If designed as a package this allows tests with the same name not to cause conflicts but can potentially cause problems when installing code via test frameworks such as Tox. "In this situation, it is strongly suggested to use a src layout where application root package resides in a sub-directory of your root"
+  - The "Tests as part of application code layout" also works in conjunction with the "src layout".
+- https://blog.ionelmc.ro/2014/05/25/python-packaging/ 
+- https://blog.ionelmc.ro/2014/06/25/python-packaging-pitfalls/
+- 
+
+Conflicting advice
+- https://docs.python-guide.org/writing/structure/
+  - Your library does not belong in an ambiguous src or python subdirectory.
+  - No reasoning or examples given
+- 
 
 
 ***
