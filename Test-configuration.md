@@ -43,14 +43,19 @@ Some common recommendations, tips and configuration settings are:
 ```bash
 pytest --pyargs mypkg
 ``` 
+- Set any project specific test options in a config file, so they are automatically set each time tests are called (https://docs.pytest.org/en/stable/example/simple.html)
+- 
+
 
 Alternative recommendations, not used in this project
 - https://docs.python-guide.org/writing/structure/
+  - Recommends to keep tests outside the main package and then use a simple (but explicit) path modification to resolve the package properly within tests
   - 
 
 Supporting notes
 
 - https://docs.pytest.org/en/stable/goodpractices.html
+- https://docs.pytest.org/en/stable/example/simple.html
 - https://blog.ionelmc.ro/2014/05/25/python-packaging/#the-structure
  
 
