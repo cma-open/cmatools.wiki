@@ -72,6 +72,8 @@
  [Command line tools](Command-lines-tools)
 
  [Testing](Testing)
+
+ [Test configuration](Testing-configuration)
 	
  [Running an application](Running-an-application)
 
