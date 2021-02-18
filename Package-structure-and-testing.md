@@ -21,7 +21,7 @@ setup.py
 
 Example packages with this structure include: pip, pytest, black, flask
 
-
+***
 
 2). Package is at root and tests is a subpackage within the main package
 
@@ -38,7 +38,7 @@ setup.py
 
 Example packages with this structure include: datashader, setuptools, xarray, scikit-learn, numpy, pandas, 
 
-
+***
 
 3). Package is within a lib directory and the test package is a subpackage of the main package
 
