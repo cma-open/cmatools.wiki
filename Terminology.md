@@ -47,5 +47,5 @@ This project will focus on the use of the delivery of a main package, with compo
   - "A snapshot of a Project at a particular point in time, denoted by a version identifier"
 
 - source archive
- - https://packaging.python.org/glossary/
- - "An archive containing the raw source code for a Release, prior to creation of a Source Distribution or Built Distribution."
+  - https://packaging.python.org/glossary/
+  - "An archive containing the raw source code for a Release, prior to creation of a Source Distribution or Built Distribution."
