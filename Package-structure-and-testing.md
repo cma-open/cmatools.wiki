@@ -7,7 +7,7 @@ These are based on the following:
 - It should not be neccessary to modify the python path directly via custom code or via steps in documentation
 
 
-1). Package is within a lib directory and place the test package at root
+1). Package is within a lib directory and the test package at root
 
 ``` bash
 lib
@@ -18,6 +18,8 @@ setup.py
 
 - Run the tests from project root via ```pytest``` or ```pytest tests``
 - This method minimises the risk of accidentally running the tests against local source code, rather than the installed code
+
+Example packages with this structure include: pip, pytest, black, flask
 
 
 2). Package is at root and tests is a subpackage within the main package
@@ -33,9 +35,22 @@ setup.py
 - This uses the recommended best practice stated by Pytest documentation (for situations where tests are a package inline with code) 
 - Do not call tests from the project root via ```pytest package/tests``` or ```pytest``` this is because the expected behaviour of the tests differs between full and development (editable) installs. For full install this method does not test the intalled code.
 
-See further details of configuration steps required, e.g. to setup.py, at:
-- g
-- g
+Example packages with this structure include: datashader, setuptools, xarray, scikit-learn, numpy, pandas, 
+
+
+3). Package is within a lib directory and the test package is a subpackage of the main package
+
+This structure variation is used by several well known packages. I'm currently unclear of the benefits of this structure for testing compared to structures 1 or 2. 
+
+``` bash
+lib
+   /package
+      /tests
+setup.py
+```
+
+Example packages with this structure include: iris, cartopy, matplotlib, 
+
 
 
  
