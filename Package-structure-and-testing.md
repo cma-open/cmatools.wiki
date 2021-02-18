@@ -6,6 +6,7 @@ These are based on the following:
 - It is better to use the features and functions of established packages rather than creating unneccessary custom code (e.g. init files or setup.py)
 - It should not be neccessary to modify the python path directly via custom code or via steps in documentation
 
+***
 
 1). Package is within a lib directory and the test package at root
 
