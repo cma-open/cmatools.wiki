@@ -61,6 +61,8 @@
 
  [Package structure examples](Package-structure-examples)
 
+ [Package structure and testing](Package-structure-and-testing)
+
  [Naming conventions](Naming-conventions)
 
  [Software versions](Software-versions)
