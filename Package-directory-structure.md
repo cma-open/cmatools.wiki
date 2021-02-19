@@ -11,44 +11,45 @@ The key decisions were:
 
 - tests directory at root and configured as a package
   - facilitates use of tests
-  - easily changed in setup to exclude the tests if users do not require access to tests after install
+  - configured in setup to exclude the tests at installation. Developers can run tests via source code,  users do not require access to tests after installation
   - subdirectories within tests to encourage clear categorisation of test development and ease of visual checks of test coverage during development 
 
 - main package nested within a "lib" directory
-  - This structure is common and noted e.g in the disutils (https://docs.python.org/3/distutils/setupscript.html?highlight=libraries) and setuptools documentation (https://setuptools.readthedocs.io/en/latest/userguide/declarative_config.html?highlight=src#using-a-src-layout), although setuptools uses "src" rather than "lib"
-  - Benefits include .............
+  - This structure is common and noted e.g in the disutils (https://docs.python.org/3/distutils/setupscript.html?highlight=libraries) and setuptools documentation (https://setuptools.readthedocs.io/en/latest/userguide/declarative_config.html?highlight=src#using-a-src-layout), although setuptools uses "src" rather than "lib".
+  - The main benefits is that the package is not locally importable from the test directory and therefore testing will always focus on installed code, not local source code
+
+For further details on impacts of package structure see https://github.com/cma-open/cmatools/wiki/Package-structure-and-testing
 
 
 ***
 
 ``` bash
-  .github
-  bin
-  cmatools
-    __init__.py
-    subpackage-a
-      __init__.py_
-      module.py
-    subpackage-b
-      __init.__py
-      anothermodule.py
-  data
-  docs
-  resources
-  scripts
-  tests
-    __init__.py
-    unit-tests
-      subpackage-a
-      subpackage-b
-    integration-tests.py
-    end-to-end-tests.py
-  .gitignore
-  LICENSE
-  README.md
-  environment.yml
-  setup.py
-  version.py
+.github
+bin
+lib
+  /cmatools
+  __init__.py
+  subpackage-a
+    __init__.py_
+    module.py
+  subpackage-b
+    __init.__py
+    anothermodule.py
+data
+docs
+resources
+scripts
+tests
+  __init__.py
+  unit-tests
+  integration-tests
+  end-to-end-tests
+  user-interface-tests
+LICENSE
+README.md
+environment.yml
+setup.py
+version.py
 ```
 
 ***
@@ -57,8 +58,8 @@ The above project structure will be repeated below, with further comments on str
 
 
 ``` bash
-.github
-scripts # 
+.github  # Dir holding girhub workflow actions. Automation of testing, documentation and releases
+scripts # All execuatable scripts e.g. shell scripts used for conda builds or to run tests
 lib #  This “root package” holds any modules not in a package, and any packages within the system
 package # 
   modules # 
@@ -74,14 +75,13 @@ data
 docs
 resources
 scripts
-tests
+tests # All tests, stored as a package and subpackages. Organised by test type
   __init__.py
   unit-tests
-    subpackage-a
-    subpackage-b
-  integration-tests.py
-  end-to-end-tests.py
-.gitignore
+  integration-tests
+  end-to-end-tests
+  user-interface-tests
+.gitignore  # File to list 
 LICENSE
 README.md
 environment.yml
