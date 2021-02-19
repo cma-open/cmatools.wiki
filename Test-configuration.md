@@ -39,12 +39,8 @@ Some common recommendations, tips and configuration settings are:
 - Test installed code to ensure the system will work for end users
 - Automate testing where possible (GitHub actions, CI pipleines etc)
 - Use testing frameworks to drive tests , e.g. Tox, Nox and test against a range of environment to prepare eg for python or dependency version upgrades
-- Run the tests via the --pyargs option, pytest will discover where mypkg is installed and collect tests from there
-```bash
-pytest --pyargs mypkg
-``` 
+- Run the tests via a method that is suited to the chosen package structure and test framework. e.g. for packages where the tests are include din line with the code and installed as a package use the --pyargs option, ```pytest --pyargs mypkg```, here pytest will discover where mypkg is installed and collect tests from there. For project structured with a src/lib directory and tests placed at root, then tests can be called via. See this page for summary notes on the impact of package structure on testing  https://github.com/cma-open/cmatools/wiki/Package-structure-and-testing
 - Set any project specific test options in a config file, so they are automatically set each time tests are called (https://docs.pytest.org/en/stable/example/simple.html)
-- 
 
 
 Alternative recommendations, not used in this project
