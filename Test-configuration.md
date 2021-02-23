@@ -7,8 +7,8 @@ The selected method should:
 
 Testing package and frameworks
 
-This training package uses pytest - a popular python testing package allowing testing via the command line, scripts, and with a wide variety of configuration options
-Testing frameworks such as Tox and Nox further extend the range of testing options and can be combined with pytest
+- This training package uses pytest - a popular python testing package allowing testing via the command line, scripts, and with a wide variety of configuration options
+- Testing frameworks such as Tox and Nox further extend the range of testing options and can be combined with pytest
 
 Test runs and configuration options that affect testing
 
@@ -19,7 +19,7 @@ Test runs and configuration options that affect testing
 
 Testing methods and configuration options include:
 
-- Documentation to record the use of command line options. The dcos must stated the directory locations from which to run commands
+- Documentation to record the use of command line options. The docs must state the directory locations from which to run commands
 - Test shell or python scripts to capture the calling of the test package, with selected options and for selected tests / directories
 - Customised test configuration files to store or automate selected or project-specific test options and to ease the calling of the test package from either manaul command line calls or via scripts
 - Customised warning message of prompts to report situation where tests are being called incorrectly or inapproripately 
@@ -35,7 +35,8 @@ Pytest notes:
 Some common recommendations, tips and configuration settings are:
 
 - Capture common config patterns in a pytest config file https://docs.pytest.org/en/stable/customize.html
-- Use a src based package structure. Pytest Good Practises recomend that if tests are included as a package (e.g. to avoid test name conflicts and available to users after install) then "it is strongly suggested to use a src layout where application root package resides in a sub-directory of your root". "This layout prevents a lot of common pitfalls and has many benefits, which are better explained in this excellent blog post by Ionel Cristian Mărieș."
+- Use a src based package structure. Pytest Good Practises recomend that if tests are included as a package (e.g. to avoid test name conflicts and available to users after install) then "it is strongly suggested to use a src layout where application root package resides in a sub-directory of your root". "This layout prevents a lot of common pitfalls and has many benefits.". See https://blog.ionelmc.ro/2014/05/25/python-packaging/, and  
+https://hynek.me/articles/testing-packaging/
 - Test installed code to ensure the system will work for end users
 - Automate testing where possible (GitHub actions, CI pipleines etc)
 - Use testing frameworks to drive tests , e.g. Tox, Nox and test against a range of environment to prepare eg for python or dependency version upgrades
@@ -53,5 +54,5 @@ Supporting notes
 - https://docs.pytest.org/en/stable/goodpractices.html
 - https://docs.pytest.org/en/stable/example/simple.html
 - https://blog.ionelmc.ro/2014/05/25/python-packaging/#the-structure
- 
+- https://hynek.me/articles/testing-packaging/
 
