@@ -1,7 +1,11 @@
 Key decisions taken during project development
 
-- Development environment
+- Development environment and dependencies
   - Conda will be used to specify a replicable development and run environment and this wil be stored within the package repo
+  - Current main dependencies
+      - python = 3.9
+      - iris >= 3.0
+      - numpy >= 1.19
 
 - System development
   - via python package, to be installed by the end user directly from source code archive
