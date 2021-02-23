@@ -3,7 +3,6 @@ Key decisions taken during project development
 - Development environment and dependencies
   - Conda will be used to specify a replicable development and run environment and this wil be stored within the package repo
   - Current main dependencies
-      - python = 3.9
       - iris >= 3.0
       - numpy >= 1.19
 
@@ -12,7 +11,7 @@ Key decisions taken during project development
   - project structured with the main package nested within a lib directory and test located a project root . See discussion at https://hynek.me/articles/testing-packaging/
 
 - Python
-  - Targetting development to Python 3.7
+  - Python 3.9
   
 - Testing
   - via Pytest 
