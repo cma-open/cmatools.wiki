@@ -35,8 +35,10 @@ Pytest notes:
 Some common recommendations, tips and configuration settings are:
 
 - Capture common config patterns in a pytest config file https://docs.pytest.org/en/stable/customize.html
-- Use a src based package structure. Pytest Good Practises recomend that if tests are included as a package (e.g. to avoid test name conflicts and available to users after install) then "it is strongly suggested to use a src layout where application root package resides in a sub-directory of your root". "This layout prevents a lot of common pitfalls and has many benefits.". See https://blog.ionelmc.ro/2014/05/25/python-packaging/, and  
-https://hynek.me/articles/testing-packaging/
+- Use a src based package structure. Pytest Good Practises recomend that if tests are included as a package (e.g. to avoid test name conflicts and available to users after install) then "it is strongly suggested to use a src layout where application root package resides in a sub-directory of your root". "This layout prevents a lot of common pitfalls and has many benefits.".  See
+    - https://blog.ionelmc.ro/2014/05/25/python-packaging/
+    - https://hynek.me/articles/testing-packaging/
+    - https://www.willprice.dev/2019/01/03/python-code-coverage.html
 - Test installed code to ensure the system will work for end users
 - Automate testing where possible (GitHub actions, CI pipleines etc)
 - Use testing frameworks to drive tests , e.g. Tox, Nox and test against a range of environment to prepare eg for python or dependency version upgrades
@@ -55,4 +57,5 @@ Supporting notes
 - https://docs.pytest.org/en/stable/example/simple.html
 - https://blog.ionelmc.ro/2014/05/25/python-packaging/#the-structure
 - https://hynek.me/articles/testing-packaging/
+- https://www.willprice.dev/2019/01/03/python-code-coverage.html
 
