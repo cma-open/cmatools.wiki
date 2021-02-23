@@ -2,6 +2,7 @@ Key decisions taken during project development
 
 - Development environment and dependencies
   - Conda will be used to specify a replicable development and run environment and this wil be stored within the package repo
+  - Adopting pyproject.toml for some system config (e.g. pytest)
   - Current main dependencies
       - iris >= 3.0
       - numpy >= 1.19
