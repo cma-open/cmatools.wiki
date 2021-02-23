@@ -5,7 +5,7 @@ Key decisions taken during project development
 
 - System development
   - via python package, to be installed by the end user directly from source code archive
-  - project structured with the main package nested within a lib directory and test located a project root 
+  - project structured with the main package nested within a lib directory and test located a project root . See discussion at https://hynek.me/articles/testing-packaging/
 
 - Python
   - Targetting development to Python 3.7
