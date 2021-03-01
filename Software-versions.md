@@ -17,7 +17,7 @@ Given a version number MAJOR.MINOR.PATCH
     - beta indicates development is considered done, but there remains some risk of issues or bugs, code and data are ready for collaboration or user testing. There remains time and resources to respond to fix any bugs
     - release-candidate (rc) indicates the main features have been designed, coded and fully tested, the team intends that no new source code will be added to this release, but time and resources still exist to respond to user testing or feedback
 
-The build metadata extensions can be used to indicate builds (and dataset runs) from Dev / Test branches.
+The build metadata extensions can also be used to indicate builds (and dataset runs) from Dev / Test branches.
 
 
 ***
@@ -47,7 +47,7 @@ Examples:
 
 - geospatial.1.0.0        
     - Stable production code (full software relase)
-    - Expected to be built and run on a production environment with full data inputs, correct ouput locations
+    - Expected to be built and run on a production environment with full data inputs, correct output locations
 
 
 ***
