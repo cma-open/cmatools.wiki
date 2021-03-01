@@ -12,7 +12,7 @@ The main repos checked to inform version settings were:
 
 ***
 
-#Summary 
+# Summary 
 
 - setuptools-scm will be used to give automatic version numbering from git tags
 - versioneer was a similar package, but it no longer maintained
