@@ -55,6 +55,28 @@ try:
     __version__ = 'unknown'
 ```
 
+### Xarray
+- uses setuptools-scm to manage version
+- uses scm version flag in setup.py
+- setup(use_scm_version={"fallback_version": "999"})
+
+### Scikit-learn
+- A minmum version of the package is imported during setup
+- Version is used from this local import and used to set the versio nin setup.py
+
+
+### Numpy
+- uses versioneer.py for version management
+- versionner.py at root
+- [versioneer] section in setup.cfg
+
+### Pandas
+- uses versioneer.py for version management
+- versionner.py at root
+- [versioneer] section in setup.cfg
+
+
+
 
 
 ***
