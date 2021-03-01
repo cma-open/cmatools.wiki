@@ -12,12 +12,10 @@ These notes are mainly for reference and were used when deciding how to structur
 
 Possible categories include:
 
-- Sample project
 - Simple module
 - Command-line tool / Command-line application
-- Application / App
-- Package
-- Package with subpackages
+- Application / "App"
+- Package / Package with subpackages
 - Libaries
 - Frameworks (e.g. dash)
 
