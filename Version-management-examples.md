@@ -39,9 +39,19 @@ The main repos checked to inform version settings were:
 ***
 
 ### Datashader
+- https://github.com/holoviz/datashader
+- uses the "param" package to extract version during setup
+- version=param.version.get_setup_version(__file__,"datashader",archive_commit="$Format:%h$"),
+- https://param.holoviz.org/Reference_Manual/param.html
 
-
-
+### Setuptools
+- hard coded into the setup.cfg file, version = 54.0.0
+- version.py within the package dir then takes the version from the installed package version metadata
+- import pkg_resources
+- try:
+-    __version__ = pkg_resources.get_distribution('setuptools').version
+- except Exception:
+-    __version__ = 'unknown'
 
 
 
