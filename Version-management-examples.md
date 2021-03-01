@@ -76,6 +76,30 @@ try:
 - [versioneer] section in setup.cfg
 
 
+***
+
+### Iris
+- version is set within the __init__file at /lib/iris/__init__
+```python
+# Iris revision.
+__version__ = "3.1.dev0
+```
+- Custom function is used to extract version for use in setup.py
+``` python
+def extract_version():
+    version = None
+    fname = os.path.join(PACKAGE_DIR, "lib", "iris", "__init__.py")
+    with open(fname) as fi:
+        for line in fi:
+            if line.startswith("__version__"):
+                _, version = line.split("=")
+                version = version.strip()[1:-1]  # Remove quotations
+                break
+    return version
+```
+
+
+
 
 
 
