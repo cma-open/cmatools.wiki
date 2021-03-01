@@ -15,10 +15,32 @@ The main repos checked to inform version settings were:
 
 ### Pip
 - https://github.com/pypa/pip
-- custom "get_version" function in setup.py to read version from __init__ file "src/pip/__init__.py" 
 - uses setuptools-scm to manage version
+- custom "get_version" function in setup.py to read version from __init__ file "src/pip/__init__.py" 
 - https://pypi.org/project/setuptools-scm/
 - https://github.com/pytest-dev/pytest/blob/master/src/_pytest/__init__.py
+
+
+### Black
+- uses setuptools-scm to manage version
+- uses scm version flag in setup.py
+- use_scm_version={"write_to": "src/_black_version.py",........
+- set to ignore locally in repo, and added to init 
+- https://github.com/psf/black/blob/master/.gitignore
+
+### Flask
+- set in init file as __version__ 
+- https://github.com/pallets/flask/blob/master/src/flask/__init__.py
+- read in during setup from setup.cfg 
+- version = attr: flask.__version__
+- https://setuptools.readthedocs.io/en/latest/userguide/declarative_config.html
+- this method is minimal and easily maintained
+
+***
+
+### Datashader
+
+
 
 
 
