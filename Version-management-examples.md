@@ -4,8 +4,9 @@ Version management may differs for software likely to be distributed via package
 
 The main repos checked to inform version settings were:
 
+- pip, pytest, black, flask
+- datashader, setuptools, xarray, scikit-learn, numpy, pandas,
 - iris, catropy, matplotlib
-- pip, pytest,
 - dash, dvc, poetry
 
 # WIP - still details to add here
