@@ -47,11 +47,13 @@ The main repos checked to inform version settings were:
 ### Setuptools
 - hard coded into the setup.cfg file, version = 54.0.0
 - version.py within the package dir then takes the version from the installed package version metadata
-- import pkg_resources
-- try:
--    __version__ = pkg_resources.get_distribution('setuptools').version
-- except Exception:
--    __version__ = 'unknown'
+``` python
+import pkg_resources
+try:
+    __version__ = pkg_resources.get_distribution('setuptools').version
+ except Exception:
+    __version__ = 'unknown'
+```
 
 
 
