@@ -1,15 +1,23 @@
 Python packages, libraries and frameworks use various processes to manage the version setting and increments of the software
 
-Version management may differs for software likely to be distributed via packaged installations from PyPi / pip, conda, or from source install from source archives (GitLab/ GitHub) 
+Version management may differ for software likely to be distributed via packaged installations from PyPi / pip, conda, or from source installs from source archives (GitLab/ GitHub) 
 
 The main repos checked to inform version settings were:
 
 - pip, pytest, black, flask
-- datashader, setuptools, xarray, scikit-learn, numpy, pandas,
-- iris, catropy, matplotlib
+- datashader, setuptools, xarray, scikit-learn, numpy, pandas
+- iris, cartopy, matplotlib
 - dash, dvc, poetry
 
-# WIP - still details to add here
+
+***
+
+#Summary 
+
+- setuptools-scm will be used to give automatic version numbering from git tags
+- versioneer was a similar package, but it no longer maintained
+- setuptools-scm is used by: pip, black, xarray, cartopy, 
+
 
 ***
 
@@ -62,8 +70,7 @@ try:
 
 ### Scikit-learn
 - A minmum version of the package is imported during setup
-- Version is used from this local import and used to set the versio nin setup.py
-
+- Version is used from this local import and used to set the version in setup.py
 
 ### Numpy
 - uses versioneer.py for version management
@@ -74,7 +81,6 @@ try:
 - uses versioneer.py for version management
 - versionner.py at root
 - [versioneer] section in setup.cfg
-
 
 ***
 
@@ -98,10 +104,28 @@ def extract_version():
     return version
 ```
 
+### Cartopy
+- uses setuptools-scm to manage version and set within setup.py
+``` python
+   use_scm_version={
+        'write_to': 'lib/cartopy/_version.py',
+    },
+```
+- the version is read in by the main package init file
+``` python
+from ._version import version as __version__  # noqa: F401
+```
 
-
-
-
+### Matplotlib
+- uses versioneer for version management, set within setup.py
+- 
+``` python
+# Get the version from versioneer
+import versioneer
+__version__ = versioneer.get_version()
+...
+version=__version__,
+```
 
 ***
 
@@ -117,7 +141,6 @@ def extract_version():
   - https://github.com/iterative/dvc/blob/master/dvc/version.py
   - setup also creates a pinned build version 
   - https://github.com/iterative/dvc/blob/master/setup.py
-
 
 ### poetry  "poetry is a tool to handle dependency installation as well as building and packaging of Python packages. It only needs one file to do all of that: the new, standardized pyproject.toml. In other words, poetry uses pyproject.toml to replace setup.py, requirements.txt, setup.cfg, MANIFEST.in and the newly added Pipfile."
   - https://github.com/python-poetry/poetry
