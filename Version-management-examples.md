@@ -11,6 +11,17 @@ The main repos checked to inform version settings were:
 
 # WIP - still details to add here
 
+***
+
+### Pip
+- https://github.com/pypa/pip
+- custom "get_version" function in setup.py to read version from __init__ file "src/pip/__init__.py" 
+- uses setuptools-scm to manage version
+- https://pypi.org/project/setuptools-scm/
+- https://github.com/pytest-dev/pytest/blob/master/src/_pytest/__init__.py
+
+
+
 
 ***
 
