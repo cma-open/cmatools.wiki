@@ -9,9 +9,10 @@ Workflows are automatically triggered by user defined optional triggers and can 
 A benefit of workflows is that they also can show the current status of the master branch in the repo.  
 A passing or failing badge is present on the repo main page allowing a "dashboard" view of current status
 
-Several workflows can be applier per repo, and several jobs can be specified per workflow
+Several workflows can be applied per repo, and several jobs can be specified per workflow.
+
 Use limits apply for different repo types. 
-Free repos can run a max of 20 concurrent jobs, with each job running for a max of 6 hrs, and a total of 72 hrs per workflow
+- Free repos can run a max of 20 concurrent jobs, with each job running for a max of 6 hrs, and a total of 72 hrs per workflow
 
 The following workflows are currently implemented:
 
