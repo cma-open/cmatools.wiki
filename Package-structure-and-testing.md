@@ -8,10 +8,10 @@ These are based on the following:
 
 ***
 
-1). Package is within a lib directory and the test package at root
+1). Package is within a src directory and the test package at root
 
 ``` bash
-lib
+src
   package
 tests
 setup.py
@@ -19,6 +19,7 @@ setup.py
 
 - Run the tests from project root via ```pytest``` or ```pytest tests```
 - This method minimises the risk of accidentally running the tests against local source code, rather than the installed code
+- The tests are prominently located at root and this facilitates a test directory structure organised by test type
 
 Example packages with this structure include: pip, pytest, black, flask
 
