@@ -1,8 +1,8 @@
 Several automated workflows are used in the project
 
-The progress of the these workflow actions can be viewed here https://github.com/cma-open/cmascience/actions
+The progress of the these workflow actions can be viewed here https://github.com/cma-open/cmatools/actions
 
-The workflows are defined in yaml files here https://github.com/cma-open/cmascience/tree/master/.github/workflows
+The workflows are defined in yaml files here https://github.com/cma-open/cmatools/tree/master/.github/workflows
 
 Workflows are automatically triggered by user defined optional triggers and can be used to automate a wide range of regular tasks applicable to the repo, software development and release
 
