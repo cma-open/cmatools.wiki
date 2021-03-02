@@ -133,9 +133,4 @@ After installing the code, and at regular points during development, a tests can
  ./runtests.sh
 ``` 
 
-**TODO - update this section**
-
-note re 
-
-python setup.py test
 
