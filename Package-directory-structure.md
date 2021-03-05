@@ -130,36 +130,7 @@ setup.py # This file configures the installation of the package, for both develo
 
 ***
 
-## scripts
-- execuatable scripts / shell scripts
 
-- _template
-  - A generic shell script template with an outline structure and prompts for script descrition, comments and examples of naming conventions
-
-- codestyle
-  - Script to reformat code style
-
-- conda
-  - Several scripts relating to the creation or remvoal of the conda development environment
-
-- docs
-  - Sphinx pages creation scripts
-
-- tests
-  - helper scripts to call all tests or seperately by test category
-
-- uninstall
-  - Uninstallation script
-
-
-## .gitignore
-- used to set any files to be ignored by the github repo, so e.g. locally built documentatino files, or test outputs, logs etc are not added back to the repo 
-## LICENSE
-## README.md
-## environment.yml
-- any general project config should be at root level
-## setup.py
-- the setup file, at root, for installing the package
 
 
 
