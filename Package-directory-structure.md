@@ -1,5 +1,3 @@
-# << This page is WIP >>
-
 This python project is structured using a src subdirectory, with tests package placed at root.
 
 The following package structure was selected based on the system requirements for this type of python package, shareable library, and command line tool system. 
@@ -19,7 +17,8 @@ The key decisions were:
 - scripts directory for executables (rather than bin)
   - easy to interpret and aids visual search
 
-For further details on impacts of package structure see https://github.com/cma-open/cmatools/wiki/Package-structure-and-testing
+For further details on impacts of package structure: 
+- https://github.com/cma-open/cmatools/wiki/Package-structure-and-testing
 
 ***
 
@@ -28,6 +27,7 @@ For further details on impacts of package structure see https://github.com/cma-o
 data
 docs
 logs
+scripts
 src
   /cmatools
   __init__.py
@@ -37,18 +37,26 @@ src
     subpackage-b
       __init.__py
       anothermodule.py
-scripts
 tests
   __init__.py
   unit-tests
   integration-tests
   end-to-end-tests
   user-interface-tests
-LICENSE
-README.md
+  conftest.py
+.coveragerc
+.gitignore
+.nojekyll
+bandit.yml
+CHANGELOG.rst
+codecov.yml
 environment.yml
+index.html
+LICENSE
+pyproject.toml
+README.md
+setup.cfg
 setup.py
-version.py
 ```
 
 ***
