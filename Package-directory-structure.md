@@ -73,7 +73,8 @@ scripts # All execuatable scripts e.g. shell scripts used for conda builds or to
 src # This “root package” contains the main python package as a subdirectory. 
     # May also holds any modules not in a package.
   package # The python package , e.g. "cmatools"
-    __init__.py
+    __init__.py # This holds docstrings to list the purpose and content of the package
+                # Currently also sets the version via __version__
     subpackage-a # Subpackages help to organise the package structure
       __init__.py_
       module.py
@@ -90,24 +91,22 @@ tests # All tests, stored as a package and subpackages. Organised by test "type"
   user-interface-tests # Tests from a user perspective and examining all user modifiable interfaces
                        # These should be tailored to the expected type of user
                        # Should cover any potential errors or unexpected input by the users 
+.coveragerc # 
 .gitignore  # File to list any files not to be stored and committed to the repo
             # Examples include the logs and data dirs, alos various tests output and system build files
+.nojekyll # 
+bandit.yml # 
 LICENSE # The chosen license applicable to the current phase of code development.
 README.md # The initial page that viewers of the GitHub repo will see. 
-          # 
-environment.yml
-setup.py
-version.py
+          # This page also hold the badges "dashboard" that shows the status of the project code, tests, etc.
+environment_*.yml # These files hold the required dependencies used to create isolated conda environments.
+                  # Used during development and by the automated testing.
+setup.cfg # Used to list configuration settings for setup.py
+setup.py # This file configures the installation of the package, for both developers and end users
+         # Various configuration options here and via the linked setup.cfg file.
 ```
 
 ***
-
-delete when moved above >>>>>>
-
-## docs
-- the user documentation, e.g to be build via sphinx
-- repo holds the source files, when built locally then will also contain the build files
-- resources
 
 ## scripts
 - execuatable scripts / shell scripts
@@ -130,11 +129,6 @@ delete when moved above >>>>>>
 - uninstall
   - Uninstallation script
 
-## tests
-- all tests, categorised into unit test, integration test, end to end tests
-- listing by test type aids with a visual assessment of test coverage (by test type)
-- there are conflicting opinions about including the test directory within or outside the python package
-- TODO, clarify advantages here 
 
 ## .gitignore
 - used to set any files to be ignored by the github repo, so e.g. locally built documentatino files, or test outputs, logs etc are not added back to the repo 
