@@ -6,9 +6,6 @@ The following package structure was selected based on the system requirements fo
 
 The key decisions were:
 
-- scripts directory for executables (rather than bin)
-  - easy to interpret and aids visual search
-
 - tests directory at root and configured as a package
   - facilitates use of tests during development
   - developers can run tests via source code,  users do not require access to tests after installation
@@ -19,8 +16,10 @@ The key decisions were:
   - The name of the subdirectory is not important,  "src" is common, some packages use  "lib".
   - The main benefits is that the package is not locally importable from the project root or from the test directory and therefore testing will always focus on installed code, not local source code
 
-For further details on impacts of package structure see https://github.com/cma-open/cmatools/wiki/Package-structure-and-testing
+- scripts directory for executables (rather than bin)
+  - easy to interpret and aids visual search
 
+For further details on impacts of package structure see https://github.com/cma-open/cmatools/wiki/Package-structure-and-testing
 
 ***
 
