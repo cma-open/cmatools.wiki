@@ -61,7 +61,7 @@ setup.py
 
 ***
 
-The above project structure will be repeated below, with comments on content and purpose
+The project structure, with comments on content and purpose
 
 
 ``` bash
