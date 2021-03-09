@@ -5,14 +5,14 @@ Next stages of development (overview and reminder)
 
 ## cmatools repo
 
-- [] Complete work for Aim 1 (helloworld CLI) command line tool
-- [] Complete work for Aim 2 (data creation, processing) basic functional command line tool
-- [] Ensure there are working examples of each type of test in the tests dir
-- [] Remove any earlier placeholder code, directories or redundant code
-- [] Check code has docstrings
-- [] Check content and structure of the Sphinx documentation from a user perspective
-- [] Clarify the elements of the Sphinx documentation that are acting as examples of Sphinx features
-- [] Include manual version updates and release schedule
+- [ ] Complete work for Aim 1 (helloworld CLI) command line tool
+- [ ] Complete work for Aim 2 (data creation, processing) basic functional command line tool
+- [ ] Ensure there are working examples of each type of test in the tests dir
+- [ ] Remove any earlier placeholder code, directories or redundant code
+- [ ] Check code has docstrings
+- [ ] Check content and structure of the Sphinx documentation from a user perspective
+- [ ] Clarify the elements of the Sphinx documentation that are acting as examples of Sphinx features
+- [ ] Include manual version updates and release schedule
 
 At this stage the working code within the cmatools repo should have enough content that a range of test exmaples can be used and a rangeof content will appear in the Sphinx documentation.
 The next stage then is to work on the cmascience repo.
