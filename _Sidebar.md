@@ -41,6 +41,8 @@
 
 # Project management
 
+[Development plan](Development-plan))
+
 [Software requirements](Software-requirements)
 
 [cmascience requirements](cmascience-requirements)
