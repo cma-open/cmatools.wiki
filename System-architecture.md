@@ -6,3 +6,6 @@ Diagrams will ideally follow the C4 model , and be stored within the repo to be 
 
 https://c4model.com/
 
+WIP
+- add example diagrams
+- include in Sphinx doc build
