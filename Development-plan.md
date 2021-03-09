@@ -14,7 +14,7 @@ Next stages of development (overview and reminder)
 - [ ] Clarify the elements of the Sphinx documentation that are acting as examples of Sphinx features
 - [ ] Include manual version updates and release schedule
 
-At this stage the working code within the cmatools repo should have enough content that a range of test exmaples can be used and a rangeof content will appear in the Sphinx documentation.
+At this stage the working code within the cmatools repo should have enough content that a range of test examples can be used and a range of content will appear in the Sphinx documentation.
 The next stage then is to work on the cmascience repo.
 
 ## cmascience repo
