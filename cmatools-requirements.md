@@ -10,6 +10,7 @@ Aim 1:
 
 Aim 2:
 - A simple data creation and processing command line tool.
+- This allow example tests to be creation for data and metadata
 
 Aim 3:
 - A suite of useful "common" functions, utilities across data formatting, download, logging, that will be useful to other project focussed repos.
