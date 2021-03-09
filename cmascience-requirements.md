@@ -1,4 +1,4 @@
-This page defines and details the project software requirements for "cmascience" python package
+This page defines and details the project software requirements for the "cmascience" python package
 
 It is very important to set early development goals that result in a working and testable system as soon as possible in the development cycle.
 
@@ -8,9 +8,13 @@ Aim 1:
 - A command line tool to list the current range of datasets available via hadobs (static list)
 
 Aim 2:
-- A command line tool to list the current, up to date, citation counts for each main refernce paper for the list of available datasets via hadobs
+- A command line tool to create a simple climate datasets.
+- This will initially be based on the basic data creation tool in cmatools, but will be expanded to hold additional processing steps and use of metadata
 
 Aim 3:
+- A command line tool to list the current, up to date, citation counts for each main reference paper for the list of available datasets via hadobs
+
+Aim 4:
 - A command line tool to list the current range of datasets available via hadobs (dynamic, scrape from website)
 
 
