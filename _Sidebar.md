@@ -41,7 +41,7 @@
 
 # Project management
 
-[Development plan](Development-plan))
+[Development plan](Development-plan)
 
 [Software requirements](Software-requirements)
 
