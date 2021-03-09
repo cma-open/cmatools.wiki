@@ -8,6 +8,7 @@ Next stages of development (overview and reminder)
 - [ ] Complete work for Aim 1 (helloworld CLI) command line tool
 - [ ] Complete work for Aim 2 (data creation, processing) basic functional command line tool
 - [ ] Ensure there are working examples of each type of test in the tests dir
+- [ ] Ensure test coverage and code quality metrics meet sufficient standards and levels
 - [ ] Remove any earlier placeholder code, directories or redundant code
 - [ ] Check code has docstrings
 - [ ] Check content and structure of the Sphinx documentation from a user perspective
@@ -22,6 +23,7 @@ The next stage then is to work on the cmascience repo.
 - [ ] Complete work for Aim 1 (A command line tool to list the current range of datasets available via hadobs)
 - [ ] Complete work for Aim 2 (A command line tool to create simple climate dataset)
 - [ ] Ensure there are working examples of each type of test in the tests dir
+- [ ] Ensure test coverage and code quality metrics meet sufficient standards and levels
 - [ ] Remove any earlier placeholder code, directories or redundant code
 - [ ] Check code has docstrings
 - [ ] Check content and structure of the Sphinx documentation from a user perspective
