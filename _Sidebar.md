@@ -17,6 +17,8 @@
 
 [Test plan](Test-plan)
 
+[Maintenance](Maintenance)
+
 [Uninstall](Uninstall)
 
 [GitHub plugins](GitHub-plugins)
