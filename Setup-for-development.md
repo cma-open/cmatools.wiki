@@ -8,7 +8,7 @@ In order to install the repo and system ready for development
 
 ## Prerequisites
 
-- The system is being developed on Linux with Python >=3.7
+- The system is being developed on Linux with Python >=3.9
 - Ensure git has been set up and configured on the development machine (use git config to check)
 
 
