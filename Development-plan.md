@@ -3,6 +3,15 @@ Next stages of development (overview and reminder)
 - Create new issues to deliver these, as required
 - Ensure each element of work selected as an issue can be achieved in less than a day
 
+
+## Current focus
+
+- work will focus initially on cmatools such that the repo will contain command lines tools as well as library functions
+- a range of tests will be developed
+- only once cmatools repository has reached a well developed state will work move to restart work on the cmascience repo
+- several of the command line tools will then be moved from cmatools to cmascience repository 
+
+
 ## cmatools repo
 
 - [ ] Complete work for Aim 1 (helloworld CLI) command line tool
