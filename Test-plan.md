@@ -24,19 +24,22 @@ Using the example command line tool "cli-simple"  the following test coverage is
         this includes testing of network access, disk write/access, http access, data downloads
         this page uses integration tests in the scope of "narrow integration tests" see
 
+- [ ] End-to-end tests
+        test the full scope of the software system from inut to user interaction and output
+        does running the software give the correct outputs?
+        these tests may run slower and will be fewer in number that other types of test
+
 - [ ] User interface tests
         testing how the user interacts with the software system
         includes command line tools, API calls, GUIs
         these tests may, or may not, require the full system to be run
         where the user interface is coded as a microservice, class or other modular unit, then linked modlues may be able to be mocked out
 
-- [ ] End-to-end tests
-        test the full scope of the software system from inut to user interaction and output
-        does running the software give the correct outputs?
-        these tests may run slower and will be fewer in number that other types of test
-
 - [ ] Installation tests 
-        confirm that the system install and is accessible to users
+        confirm that the system installs and is accessible to users
+
+- Test coverage
+        confirm test coverage is at a high level
 
 - [ ] Documentation tests
         confirm the new functionlity has been documented and the documentation builds as expected
