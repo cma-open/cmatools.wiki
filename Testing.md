@@ -2,7 +2,7 @@
 
 Testing of such software occurs at different levels. The naming of each level is not standardised, but it is widely agreed that testing should involve very many unit tests that cover the code base at a fine grained level, such as for each class method and function. These should be small and quick to run. Other tests should cover the way the developed system interacts with other systems (integration tests). Tests should ensure that the system functions as expected, and runs correctly accross a whole analysis flow or pipeline (e.g from inputs to outputs). A limited number of tests should also cover how the software is used and interacted with by the end user. 
 
-###Tests directory
+### Tests directory
 - impact and options for tests dir
 - behaviour via pip install -e .  vs pip install .
 
