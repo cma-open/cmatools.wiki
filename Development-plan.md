@@ -49,6 +49,11 @@ The next stage is to link the two repos more closely and begin moving any common
 - [ ] Illustrate the testing strategy and process for testing both repos together
 
 
+## cmadata repo (WIP: not public yet)
 
+- [x] Create new repo to host synthetic data creation python package (for empahsis on testing)
+- [ ] Link to source and use cmatools package 
+- [ ] Add placeholder dirs to cover key data types
+- [ ] Deliver initial examples for netcdf
 
 
