@@ -51,7 +51,7 @@ The next stage is to link the two repos more closely and begin moving any common
 
 ## cmadata repo (WIP: not public yet)
 
-- [x] Create new repo to host synthetic data creation python package (for empahsis on testing)
+- [x] Create new repo to host synthetic data creation python package (emphasis on testing)
 - [ ] Link to source and use cmatools package 
 - [ ] Add placeholder dirs to cover key data types
 - [ ] Deliver initial examples for netcdf
