@@ -17,7 +17,8 @@ These are intended to work as follows
   - Examples include the creation of a new command line science analysis tool
   - Illustrates how dependencies can be automatically available from other repos, such as cma-tools
 
-- Workflows
+- Use and Workflows
+
 In this scenario, using the two repos, it would be expected that as a science project developes, such as cma-science, that any tools, scripts or functions that are considered generic, would be ported to the cma-tools repo, and called from there. The cma-tools would therefore increase and develop over time and hold a range of tools likely to be useful for other cma scientists 
 
 - Learning content and template coverage
