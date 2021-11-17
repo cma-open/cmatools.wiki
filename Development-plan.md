@@ -14,7 +14,9 @@ Next stages of development (overview and reminder)
 
 ## cmatools repo
 
-- [ ] Current branches in development are jpw-17 and dev-45 , these are part historic, aim to quickly update and merge these back in then move onfurther via future numered issues
+- [ ] Current branches in development are jpw-17 and dev-45 , these are part historic, aim to quickly update and merge these back in then move on further via future numbered issues
+    - [ ] Finish and close jpw-17
+    - [ ] Finish and close dev-45
 - [ ] Complete work for Aim 1 (helloworld CLI) command line tool
 - [ ] Complete work for Aim 2 (data creation, processing) basic functional command line tool
 - [ ] Ensure there are working examples of each type of test in the tests dir
