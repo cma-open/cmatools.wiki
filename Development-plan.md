@@ -30,6 +30,7 @@ Next stages of development (overview and reminder)
 At this stage the working code within the cmatools repo should have enough content that a range of test examples can be used and a range of content will appear in the Sphinx documentation.
 The next stage then is to work on the cmascience repo.
 
+
 ## cmascience repo
 
 - [ ] Complete work for Aim 1 (A command line tool to list the current range of datasets available via hadobs)
@@ -42,8 +43,10 @@ The next stage then is to work on the cmascience repo.
 - [ ] Clarify the elements of the Sphinx documentation that are acting as examples of Sphinx features
 - [ ] Include manual version updates and release schedule
 
-At this stage there will be working, tested, documented code in both repos. 
 
+## All repos / whole project
+
+At this stage there will be working, tested, documented code in both repos. 
 The next stage is to link the two repos more closely and begin moving any common functions to the cmatools repo, for use by cmascience.
 
 - [ ] Review what functionality in cmascience can move to cmatools
