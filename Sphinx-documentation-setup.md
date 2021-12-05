@@ -38,11 +38,14 @@ Options / Notes
 - Private (non public) members are not documented by default , private-members
 - Section and pages can be referenced a directly by section title, e.g.  :ref:`section-title`. 
 
-Example sites with sphinx
+Example package with a similar docstring style and documenttino output
+
+- https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.Series.html
+
+Other example sites using sphinx
 
 - https://jupyter-notebook.readthedocs.io/en/stable/
 - https://requests.readthedocs.io/en/master/
-- https://documen.tician.de/pycuda/index.html
 
 
 Refs
