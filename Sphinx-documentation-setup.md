@@ -38,7 +38,7 @@ Options / Notes
 - Private (non public) members are not documented by default , private-members
 - Section and pages can be referenced a directly by section title, e.g.  :ref:`section-title`. 
 
-Example package with a similar docstring style and documenttino output
+Example package with a similar docstring style and documentation output
 
 - https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.Series.html
 
