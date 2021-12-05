@@ -12,7 +12,13 @@
 - Docstrings will follow the Numpy format 
   - https://numpydoc.readthedocs.io/en/latest/format.html
   - https://numpydoc.readthedocs.io/en/latest/example.html#example
-  - https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html
+  - https://numpydoc.readthedocs.io/en/latest/install.htm
+  - There are various options for numpy style documentation, therefore a consistent subset of these were selected, these are documented in an example subpackage within this repo
+    - src/cmatools/examplesubpackage/example_cmatools.py
+    - this follows the example of key python packages such as pandas and xarray in the way e.g. that classes are documented
+    - e.g.
+      - https://github.com/pydata/xarray/blob/main/xarray/core/dataset.py#L577-L7731
+      - https://github.com/pandas-dev/pandas/blob/v1.3.4/pandas/core/frame.py#L456-L10751
 
 ## Automation and pre-commits
 - The project uses pre-commits to automatically format code style and format
