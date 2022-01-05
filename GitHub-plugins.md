@@ -18,6 +18,7 @@ Codacy
 - Sign up for an account at www.codacy.com
 - Add organisations and repositories to monitor
 - Copy the repo specific badge to the repository to enable live reporting of code status
+- Code Patterns: disable PEP257 tool
 
 
 
