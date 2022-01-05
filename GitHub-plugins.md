@@ -19,6 +19,7 @@ Codacy
 - Add organisations and repositories to monitor
 - Copy the repo specific badge to the repository to enable live reporting of code status
 - Code Patterns: disable PEP257 tool
+- Code Patterns: verify correct python 3 version of PyLint is enabled
 
 
 
