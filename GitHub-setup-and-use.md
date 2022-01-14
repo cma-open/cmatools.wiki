@@ -27,6 +27,8 @@ e.g. merge options can be chosen at the point of merge by the developer, or a se
 
 The following have currently been set for this repo:
 - Automatically delete head branches
+- Some workflows require GitHub API access, these are configued via adding personal access tokens to repo secrets. The secrets are then safely accessible via the workflow actions.
+
 
 
 
