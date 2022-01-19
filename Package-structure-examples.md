@@ -30,27 +30,28 @@ The main repos checked to inform package structure for shareable packages, libra
 The summary python strutures chosen for this cmatools project, following assessment of these repos, were:
 
 - Tests directory as a package (with init)
-- Tests directory nested within the main package (tests as a subpackage)
-- Main package nested within a lib directory
+- Tests directory at root of the main package
+- Main package nested within a src directory
 
 The advantages of this are:
 
-- Users will be able to run the tests after installation but also these can easily excluded from the install later, if required
+- Developers can run the tests after cloning the repo.
 - Testing will be focussed on installed code, rather than accidental testing of local source code
 
 Advice based on these main sources
 - https://docs.pytest.org/en/stable/goodpractices.html
-  - For "Tests outside application code layout" the tests dir can be a simple directory or a package. If designed as a package this allows tests with the same name not to cause conflicts but can potentially cause problems when installing code via test frameworks such as Tox. "In this situation, it is strongly suggested to use a src layout where application root package resides in a sub-directory of your root"
-  - The "Tests as part of application code layout" also works in conjunction with the "src layout".
+  - For "Tests outside application code layout" the tests dir can be a simple directory or a package. 
+  - If designed as a package this allows tests with the same name not to cause conflicts but can potentially cause problems when installing code via test frameworks such as Tox. 
+    - "In this situation, it is strongly suggested to use a src layout where application root package resides in a sub-directory of your root"
+- The "Tests as part of application code layout" also works in conjunction with the "src layout".
 - https://blog.ionelmc.ro/2014/05/25/python-packaging/ 
 - https://blog.ionelmc.ro/2014/06/25/python-packaging-pitfalls/
-- 
+
 
 Conflicting advice
 - https://docs.python-guide.org/writing/structure/
   - Your library does not belong in an ambiguous src or python subdirectory.
   - No reasoning or examples given
-- 
 
 
 ***
@@ -58,10 +59,10 @@ Conflicting advice
 There are various pros and cons of the alternative structures for setting up a python package:
 
 - Tests directory at root, not a package
-  - Useful when end users do not need to access the test suite and therefore installations are minimised
+  - Useful when end users do not need to access the test suite and therefore installation code downloads are minimised
   - As the tests directory is not a package it is not installed during setup
 - Tests directory at root, as a package
-  - Useful when end users do not need to access the test suite and therefore installations are minimised
+  - Useful when end users do not need to access the test suite and therefore installations code downloads are minimised
   - This structure typically involves the test package being actively excluded from the installation by setup.py
   - If installed in site-packages during setup any package named "tests" would cause namespace conflicts
 
