@@ -9,3 +9,19 @@ https://c4model.com/
 WIP
 - add example diagrams
 - include in Sphinx doc build
+
+Test
+
+```mermaid
+flowchart TB
+ subgraph Public
+    workflows-->cmatools
+    cmatools-->cmascience
+    cmatools-->simple
+    overview
+    end
+    subgraph Private
+    workflows-->tools
+    tools-->science
+    end
+```
