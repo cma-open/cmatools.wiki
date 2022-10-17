@@ -1,3 +1,6 @@
+See overview repo wiki for generic guidance
+- https://github.com/cma-open/overview/wiki/Software-requirements-(generic)
+
 This page defines and details the project software requirements for the "cmatools" python package
 
 It is very important to set early development goals that result in a working and testable system as soon as possible in the development cycle.
