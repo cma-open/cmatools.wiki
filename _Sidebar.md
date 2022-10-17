@@ -43,8 +43,6 @@
 
 # Project management
 
-[Software requirements](Software-requirements)
-
 [cmascience requirements](cmascience-requirements)
 
 [cmatools requirements](cmatools-requirements)
