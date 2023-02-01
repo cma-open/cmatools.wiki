@@ -5,32 +5,35 @@ Version management may differ for software likely to be distributed via packaged
 The main repos checked to inform version settings were:
 
 - pip, pytest, black
-- datashader, xarray, scikit-learn, numpy, pandas
+- datashader, xarray, scikit-learn, 
+- numpy, pandas
 - iris, matplotlib
-- dash, dvc, poetry
+- dash, dvc
 
 ---
 
-Packages reviewed and checked last: Jan 2023
-
-***
-
 # Summary 
 
+- Packages reviewed and checked last: Jan 2023 (12 packages checked)
 - setuptools-scm will be used to give automatic version numbering from git tags
 - versioneer was a similar package, but it no longer maintained
-- setuptools-scm is used by: pip, black, xarray, cartopy, 
+- setuptools-scm used by: 7 / 12
+- versioneer used by: 2/ 12
+- other version management: 3 / 12
 
 Packages by version method
-- x
-- y
-- z
+- setutools-scm: pip, pytest, black, xarray, iris, matplotlib, dvc
+- versioneer: numpy, pandas,
+- param: datashader, 
+- other: scikit-learn, dash
 
 ***
 
 ### Pip
 - https://github.com/pypa/pip
-- direct edit of __version__ variable
+- setuptools-scm
+- SemVer
+- https://github.com/pypa/pip/blob/main/src/pip/_vendor/platformdirs/version.py
 - custom "get_version" function in setup.py
 - variable __version__ in __init__.py file
     - reads version from __init__ file "src/pip/__init__.py" 
@@ -38,7 +41,6 @@ Packages by version method
     - https://github.com/pytest-dev/pytest/blob/main/setup.cfg
 - use examples
     - from pip import __version__
-
 
 ### Pytest
 - setuptools-scm to manage version
@@ -52,7 +54,6 @@ Packages by version method
 - use examples
     - import pytest
     - pytest.version_tuple  # (7, 0, 0)
-
 
 ### Black
 - setuptools-scm to manage version
@@ -117,12 +118,12 @@ Packages by version method
 - setuptools-scm
 - SemVer
 
-
 ***
 
 ### Dash 
 - "Dash is a productive Python framework for building web analytic applications"  
 - direct edit of file
+- Semver
 - https://github.com/plotly/dash
 - version.py file holds the version number, e.g. `__version__ = "1.19.0"`
 - This is read in by setup.py at installation
