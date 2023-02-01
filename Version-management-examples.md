@@ -9,6 +9,9 @@ The main repos checked to inform version settings were:
 - iris, cartopy, matplotlib
 - dash, dvc, poetry
 
+---
+
+Packages reviewed and checked last: Jan 2023
 
 ***
 
@@ -24,8 +27,11 @@ The main repos checked to inform version settings were:
 ### Pip
 - https://github.com/pypa/pip
 - uses setuptools-scm to manage version
-- custom "get_version" function in setup.py to read version from __init__ file "src/pip/__init__.py" 
-- https://pypi.org/project/setuptools-scm/
+- custom "get_version" function in setup.py
+    - reads version from __init__ file "src/pip/__init__.py" 
+    - https://pypi.org/project/setuptools-scm/
+
+
 - https://github.com/pytest-dev/pytest/blob/master/src/_pytest/__init__.py
 
 
