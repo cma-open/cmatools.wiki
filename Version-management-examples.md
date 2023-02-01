@@ -4,9 +4,9 @@ Version management may differ for software likely to be distributed via packaged
 
 The main repos checked to inform version settings were:
 
-- pip, pytest, black, flask
-- datashader, setuptools, xarray, scikit-learn, numpy, pandas
-- iris, cartopy, matplotlib
+- pip, pytest, black
+- datashader, xarray, scikit-learn, numpy, pandas
+- iris, matplotlib
 - dash, dvc, poetry
 
 ---
@@ -21,138 +21,122 @@ Packages reviewed and checked last: Jan 2023
 - versioneer was a similar package, but it no longer maintained
 - setuptools-scm is used by: pip, black, xarray, cartopy, 
 
+Packages by version method
+- x
+- y
+- z
 
 ***
 
 ### Pip
 - https://github.com/pypa/pip
-- uses setuptools-scm to manage version
+- direct edit of __version__ variable
 - custom "get_version" function in setup.py
+- variable __version__ in __init__.py file
     - reads version from __init__ file "src/pip/__init__.py" 
-    - https://pypi.org/project/setuptools-scm/
+    - https://github.com/pypa/pip/blob/main/src/pip/__init__.py
+    - https://github.com/pytest-dev/pytest/blob/main/setup.cfg
+- use examples
+    - from pip import __version__
 
 
-- https://github.com/pytest-dev/pytest/blob/master/src/_pytest/__init__.py
+### Pytest
+- setuptools-scm to manage version
+- SemVer
+- key files
+    - https://github.com/pytest-dev/pytest/blob/main/pyproject.toml
+    - https://github.com/pytest-dev/pytest/blob/main/src/_pytest/__init__.py
+    - https://github.com/pytest-dev/pytest/blob/main/pyproject.toml
+    - https://github.com/pytest-dev/pytest/blob/main/doc/en/conf.py
+    - https://github.com/pytest-dev/pytest/blob/main/.gitignore
+- use examples
+    - import pytest
+    - pytest.version_tuple  # (7, 0, 0)
 
 
 ### Black
-- uses setuptools-scm to manage version
-- uses scm version flag in setup.py
-- use_scm_version={"write_to": "src/_black_version.py",........
+- setuptools-scm to manage version
+- SemVer
 - set to ignore locally in repo, and added to init 
 - https://github.com/psf/black/blob/master/.gitignore
-
-### Flask
-- set in init file as __version__ 
-- https://github.com/pallets/flask/blob/master/src/flask/__init__.py
-- read in during setup from setup.cfg 
-- version = attr: flask.__version__
-- https://setuptools.readthedocs.io/en/latest/userguide/declarative_config.html
-- this method is minimal and easily maintained
+- https://github.com/psf/black/blob/main/pyproject.toml
 
 ***
 
 ### Datashader
 - https://github.com/holoviz/datashader
+- SemVer
 - uses the "param" package to extract version during setup
 - version=param.version.get_setup_version(__file__,"datashader",archive_commit="$Format:%h$"),
 - https://param.holoviz.org/Reference_Manual/param.html
+- https://param.holoviz.org/reference.html?highlight=version#param.version.Version
 
-### Setuptools
-- hard coded into the setup.cfg file, version = 54.0.0
-- version.py within the package dir then takes the version from the installed package version metadata
-``` python
-import pkg_resources
-try:
-    __version__ = pkg_resources.get_distribution('setuptools').version
- except Exception:
-    __version__ = 'unknown'
-```
 
 ### Xarray
-- uses setuptools-scm to manage version
+- setuptools-scm to manage version
+- CalVer
 - uses scm version flag in setup.py
 - setup(use_scm_version={"fallback_version": "999"})
+- set in pyproject.toml
+- https://github.com/pydata/xarray/blob/main/pyproject.toml
+- https://github.com/pydata/xarray/blob/main/.github/workflows/configure-testpypi-version.py
 
 ### Scikit-learn
-- A minmum version of the package is imported during setup
+- set in __init__.py
+- SemVer
 - Version is used from this local import and used to set the version in setup.py
+- https://github.com/scikit-learn/scikit-learn/blob/main/sklearn/__init__.py
 
 ### Numpy
+- SemVer
 - uses versioneer.py for version management
 - versionner.py at root
 - [versioneer] section in setup.cfg
 
 ### Pandas
 - uses versioneer.py for version management
+- SemVer
 - versionner.py at root
 - [versioneer] section in setup.cfg
+- https://github.com/pandas-dev/pandas/blob/main/scripts/generate_version.py
+- https://github.com/pandas-dev/pandas/blob/main/pandas/_version.py
+- https://github.com/pandas-dev/pandas/blob/main/pandas/tests/test_common.py#L160
+- https://github.com/pandas-dev/pandas/blob/main/doc/source/conf.py
 
 ***
 
 ### Iris
-- version is set within the __init__file at /lib/iris/__init__
-```python
-# Iris revision.
-__version__ = "3.1.dev0
-```
-- Custom function is used to extract version for use in setup.py
-``` python
-def extract_version():
-    version = None
-    fname = os.path.join(PACKAGE_DIR, "lib", "iris", "__init__.py")
-    with open(fname) as fi:
-        for line in fi:
-            if line.startswith("__version__"):
-                _, version = line.split("=")
-                version = version.strip()[1:-1]  # Remove quotations
-                break
-    return version
-```
+- setuptools-scm
+- SemVer
+- https://github.com/SciTools/iris/blob/main/pyproject.toml#L11
+- https://github.com/SciTools/iris/blob/main/.gitignore
+- https://github.com/SciTools/iris/blob/main/lib/iris/__init__.py
 
-### Cartopy
-- uses setuptools-scm to manage version and set within setup.py
-``` python
-   use_scm_version={
-        'write_to': 'lib/cartopy/_version.py',
-    },
-```
-- the version is read in by the main package init file
-``` python
-from ._version import version as __version__  # noqa: F401
-```
 
 ### Matplotlib
-- uses versioneer for version management, set within setup.py
-- 
-``` python
-# Get the version from versioneer
-import versioneer
-__version__ = versioneer.get_version()
-...
-version=__version__,
-```
+- setuptools-scm
+- SemVer
+
 
 ***
 
-### Dash "Dash is a productive Python framework for building web analytic applications"  
- - https://github.com/plotly/dash
- - version.py file holds the version number, e.g. `__version__ = "1.19.0"`
- - This is read in by setup.py at installation
+### Dash 
+- "Dash is a productive Python framework for building web analytic applications"  
+- direct edit of file
+- https://github.com/plotly/dash
+- version.py file holds the version number, e.g. `__version__ = "1.19.0"`
+- This is read in by setup.py at installation
+- https://github.com/plotly/dash/blob/master/setup.py
+- https://github.com/plotly/dash/blob/master/dash/__init__.py
+- https://github.com/plotly/dash/blob/master/dash/version.py
 
-### DVC "An open-source tool for data science and machine learning projects"  
-  - https://github.com/iterative/dvc
-  - version.py holds version number 
-  - include access and use of git branch info
-  - https://github.com/iterative/dvc/blob/master/dvc/version.py
-  - setup also creates a pinned build version 
-  - https://github.com/iterative/dvc/blob/master/setup.py
-
-### poetry  "poetry is a tool to handle dependency installation as well as building and packaging of Python packages. It only needs one file to do all of that: the new, standardized pyproject.toml. In other words, poetry uses pyproject.toml to replace setup.py, requirements.txt, setup.cfg, MANIFEST.in and the newly added Pipfile."
-  - https://github.com/python-poetry/poetry
-  - version file at poetry/poetry/`__version__ = "1.2.0a0"`
-  - version set within pyproject.toml  (replaces setup.py)
-
+### DVC 
+- "An open-source tool for data science and machine learning projects"  
+- setuptools-scm
+- SemVer
+- https://github.com/iterative/dvc/blob/main/dvc/version.py
+- https://github.com/iterative/dvc/blob/main/.github/workflows/packages.yaml
+- https://github.com/iterative/dvc/blob/main/pyproject.toml
 
 
 
