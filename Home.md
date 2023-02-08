@@ -10,9 +10,9 @@ A full description of the contents of this wiki is outlined here:
 
 - https://github.com/cma-open/cmatools/wiki/Wiki-contents
 
-The current development plan 
+The current development plan - see overview repo
 
-- https://github.com/cma-open/cmatools/wiki/Development-plan
+- https://github.com/cma-open/overview/wiki/Development-plan
 
 
 View the documentation [here](https://cma-open.github.io/cmatools/docs/build/index.html)
